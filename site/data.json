@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-27T20:54:53+00:00",
+ "generated": "2026-11-30T23:01:35+00:00",
  "window_hours": 72,
- "scanned": 2959,
+ "scanned": 3112,
  "cutline": 60,
  "segments": {
   "edge-vpn": {
@@ -10,7 +10,7 @@
    "items": [
     {
      "id": "CVE-2026-126256",
-     "headline": "A out-of-bounds read vulnerability in Fortinet FortiOS 8.0.0 through 8.0.2, FortiOS 7.6.0 through 7.6.8, FortiOS 7.4.0 through 7.4.13, FortiOS 7.2 all versio...",
+     "headline": "A out-of-bounds read vulnerability in Fortinet FortiOS 8.0.0 through 8.0.1, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2.0 through ...",
      "products": [],
      "score": 37,
      "factors": [
@@ -34,6 +34,31 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126256",
      "take": "",
      "action": ""
+    },
+    {
+     "id": "CVE-2024-46669",
+     "headline": "An\u00a0Integer Overflow or Wraparound vulnerability [CWE-190] vulnerability in Fortinet FortiOS 7.4.0 through 7.4.4, FortiOS 7.2.0 through 7.2.11 may allow an au...",
+     "products": [
+      "fortios"
+     ],
+     "score": 34,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 3.5",
+       "points": 4
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 3.5,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-46669",
+     "take": "",
+     "action": ""
     }
    ],
    "above": 0
@@ -43,15 +68,15 @@
    "blurb": "Windows Server, Exchange, Entra, and the Microsoft 365 estate.",
    "items": [
     {
-     "id": "CVE-2026-111497",
-     "headline": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthe...",
+     "id": "CVE-2026-21510",
+     "headline": "Protection mechanism failure in Windows Shell allows an unauthorized attacker to bypass a security feature over a network",
      "products": [
-      "arrow",
-      "brotli",
-      "bun",
-      "p7zip"
+      "windows 10 1607",
+      "windows 10 1809",
+      "windows 10 21h2",
+      "windows 10 22h2"
      ],
-     "score": 99,
+     "score": 79,
      "factors": [
       {
        "label": "Listed as actively exploited",
@@ -62,28 +87,37 @@
        "points": 30
       },
       {
-       "label": "Exploit likelihood 1.00",
-       "points": 20
+       "label": "Exploit likelihood 0.01",
+       "points": 0
       },
       {
-       "label": "Severity 9.2",
+       "label": "Severity 8.8",
        "points": 9
       }
      ],
      "kev": true,
      "ransomware": false,
-     "epss": 1.0,
-     "cvss": 9.2,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497",
+     "epss": 0.012,
+     "cvss": 8.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510",
      "take": "",
-     "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+     "action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable."
     },
     {
-     "id": "CVE-2026-109484",
-     "headline": "Failure to sanitize special elements into a different plane (special element injection) in Azure App Service allows an unauthorized attacker to elevate privi...",
-     "products": [],
-     "score": 40,
+     "id": "CVE-2026-21513",
+     "headline": "Protection mechanism failure in MSHTML Framework allows an unauthorized attacker to bypass a security feature over a network",
+     "products": [
+      "windows 10 1607",
+      "windows 10 1809",
+      "windows 10 21h2",
+      "windows 10 22h2"
+     ],
+     "score": 79,
      "factors": [
+      {
+       "label": "Listed as actively exploited",
+       "points": 40
+      },
       {
        "label": "Runs in this environment",
        "points": 30
@@ -93,83 +127,69 @@
        "points": 0
       },
       {
-       "label": "Severity 10.0",
-       "points": 10
+       "label": "Severity 8.8",
+       "points": 9
       }
      ],
-     "kev": false,
+     "kev": true,
      "ransomware": false,
-     "epss": 0.018,
-     "cvss": 10.0,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109484",
+     "epss": 0.021,
+     "cvss": 8.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513",
      "take": "",
-     "action": ""
+     "action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable."
     },
     {
-     "id": "CVE-2026-112732",
-     "headline": "Double free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network",
-     "products": [],
-     "score": 40,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.8",
-       "points": 10
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.013,
-     "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112732",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-112967",
-     "headline": "Heap-based buffer overflow in Windows Xbox Live Networking Service allows an unauthorized attacker to execute code over a network",
+     "id": "CVE-2026-21519",
+     "headline": "Access of resource using incompatible type ('type confusion') in Desktop Window Manager allows an authorized attacker to elevate privileges locally",
      "products": [
+      "windows 10 1607",
       "windows 10 1809",
       "windows 10 21h2",
-      "windows 10 22h2",
-      "windows 11 23h2"
+      "windows 10 22h2"
      ],
-     "score": 40,
+     "score": 78,
      "factors": [
+      {
+       "label": "Listed as actively exploited",
+       "points": 40
+      },
       {
        "label": "Runs in this environment",
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.01",
+       "label": "Exploit likelihood 0.00",
        "points": 0
       },
       {
-       "label": "Severity 9.8",
-       "points": 10
+       "label": "Severity 7.8",
+       "points": 8
       }
      ],
-     "kev": false,
+     "kev": true,
      "ransomware": false,
-     "epss": 0.01,
-     "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112967",
+     "epss": 0.005,
+     "cvss": 7.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519",
      "take": "",
-     "action": ""
+     "action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable."
     },
     {
-     "id": "CVE-2026-118285",
-     "headline": "Server-side request forgery in Azure Machine Learning allows an authorized attacker to elevate privileges over a network",
-     "products": [],
-     "score": 40,
+     "id": "CVE-2026-21533",
+     "headline": "Improper privilege management in Windows Remote Desktop allows an authorized attacker to elevate privileges locally",
+     "products": [
+      "windows 10 1607",
+      "windows 10 1809",
+      "windows 10 21h2",
+      "windows 10 22h2"
+     ],
+     "score": 78,
      "factors": [
+      {
+       "label": "Listed as actively exploited",
+       "points": 40
+      },
       {
        "label": "Runs in this environment",
        "points": 30
@@ -179,26 +199,69 @@
        "points": 0
       },
       {
-       "label": "Severity 9.6",
-       "points": 10
+       "label": "Severity 7.8",
+       "points": 8
       }
      ],
-     "kev": false,
+     "kev": true,
+     "ransomware": false,
+     "epss": 0.006,
+     "cvss": 7.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533",
+     "take": "",
+     "action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable."
+    },
+    {
+     "id": "CVE-2026-20805",
+     "headline": "Exposure of sensitive information to an unauthorized actor in Desktop Window Manager allows an authorized attacker to disclose information locally",
+     "products": [
+      "windows 10 1607",
+      "windows 10 1809",
+      "windows 10 21h2",
+      "windows 10 22h2"
+     ],
+     "score": 76,
+     "factors": [
+      {
+       "label": "Listed as actively exploited",
+       "points": 40
+      },
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 5.5",
+       "points": 6
+      }
+     ],
+     "kev": true,
      "ransomware": false,
      "epss": 0.007,
-     "cvss": 9.6,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118285",
+     "cvss": 5.5,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20805",
      "take": "",
-     "action": ""
+     "action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable."
     },
     {
-     "id": "CVE-2026-50691",
-     "headline": "Improper authorization in M365 Copilot allows an authorized attacker to elevate privileges over a network",
+     "id": "CVE-2026-21525",
+     "headline": "Null pointer dereference in Windows Remote Access Connection Manager allows an unauthorized attacker to deny service locally",
      "products": [
-      "365 copilot"
+      "windows 10 1607",
+      "windows 10 1809",
+      "windows 10 21h2",
+      "windows 10 22h2"
      ],
-     "score": 40,
+     "score": 76,
      "factors": [
+      {
+       "label": "Listed as actively exploited",
+       "points": 40
+      },
       {
        "label": "Runs in this environment",
        "points": 30
@@ -208,26 +271,30 @@
        "points": 0
       },
       {
-       "label": "Severity 9.9",
-       "points": 10
+       "label": "Severity 6.2",
+       "points": 6
       }
      ],
-     "kev": false,
+     "kev": true,
      "ransomware": false,
      "epss": 0.008,
-     "cvss": 9.9,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50691",
+     "cvss": 6.2,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525",
      "take": "",
-     "action": ""
+     "action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable."
     },
     {
-     "id": "CVE-2026-62841",
-     "headline": "Improper authentication in Azure Event Grid allows an unauthorized attacker to elevate privileges over a network",
+     "id": "CVE-2026-45498",
+     "headline": "Uncontrolled resource consumption in Microsoft Defender allows an unauthorized attacker to deny service locally",
      "products": [
-      "azure event grid"
+      "defender antimalware platform"
      ],
-     "score": 40,
+     "score": 74,
      "factors": [
+      {
+       "label": "Listed as actively exploited",
+       "points": 40
+      },
       {
        "label": "Runs in this environment",
        "points": 30
@@ -235,6 +302,35 @@
       {
        "label": "Exploit likelihood 0.01",
        "points": 0
+      },
+      {
+       "label": "Severity 4.0",
+       "points": 4
+      }
+     ],
+     "kev": true,
+     "ransomware": false,
+     "epss": 0.013,
+     "cvss": 4.0,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45498",
+     "take": "",
+     "action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable."
+    },
+    {
+     "id": "CVE-2015-0701",
+     "headline": "Cisco UCS Central Software before 1.3(1a) allows remote attackers to execute arbitrary commands via a crafted HTTP request, aka Bug ID CSCut46961",
+     "products": [
+      "ucs central software"
+     ],
+     "score": 41,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.04",
+       "points": 1
       },
       {
        "label": "Severity 10.0",
@@ -243,16 +339,18 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.013,
+     "epss": 0.045,
      "cvss": 10.0,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62841",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-0701",
      "take": "",
      "action": ""
     },
     {
-     "id": "CVE-2026-70193",
-     "headline": "Improper limitation of a pathname to a restricted directory ('path traversal') in Microsoft Office SharePoint allows an authorized attacker to execute code o...",
-     "products": [],
+     "id": "CVE-2016-1352",
+     "headline": "Cisco Unified Computing System (UCS) Central Software 1.3(1b) and earlier allows remote attackers to execute arbitrary OS commands via a crafted HTTP request...",
+     "products": [
+      "ucs central software"
+     ],
      "score": 40,
      "factors": [
       {
@@ -264,21 +362,21 @@
        "points": 0
       },
       {
-       "label": "Severity 9.9",
+       "label": "Severity 9.8",
        "points": 10
       }
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.016,
-     "cvss": 9.9,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-70193",
+     "epss": 0.022,
+     "cvss": 9.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-1352",
      "take": "",
      "action": ""
     },
     {
-     "id": "CVE-2026-95882",
-     "headline": "Stack-based buffer overflow in Windows Microsoft DirectMusic allows an unauthorized attacker to execute code over a network",
+     "id": "CVE-2026-119958",
+     "headline": "Out-of-bounds write in Windows LDAP - Lightweight Directory Access Protocol allows an unauthorized attacker to execute code over a network",
      "products": [
       "windows 10 1607",
       "windows 10 1809",
@@ -304,18 +402,15 @@
      "ransomware": false,
      "epss": 0.01,
      "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95882",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119958",
      "take": "",
      "action": ""
     },
     {
-     "id": "CVE-2026-95901",
-     "headline": "Double free in Windows Microsoft DirectMusic allows an unauthorized attacker to execute code over a network",
+     "id": "CVE-2026-21536",
+     "headline": "Unrestricted upload of file with dangerous type in Microsoft Devices Pricing Program allows an unauthorized attacker to execute code over a network",
      "products": [
-      "windows 10 1607",
-      "windows 10 1809",
-      "windows 10 21h2",
-      "windows 10 22h2"
+      "devices pricing program"
      ],
      "score": 40,
      "factors": [
@@ -334,17 +429,19 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.01,
+     "epss": 0.012,
      "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95901",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21536",
      "take": "",
      "action": ""
     },
     {
-     "id": "CVE-2026-113824",
-     "headline": "Authorization bypass through user-controlled key in Microsoft Clarity allows an unauthorized attacker to elevate privileges over a network",
-     "products": [],
-     "score": 39,
+     "id": "CVE-2026-24300",
+     "headline": "Improper access control in Azure Front Door (AFD) allows an unauthorized attacker to elevate privileges over a network",
+     "products": [
+      "azure front door"
+     ],
+     "score": 40,
      "factors": [
       {
        "label": "Runs in this environment",
@@ -355,99 +452,38 @@
        "points": 0
       },
       {
-       "label": "Severity 9.1",
-       "points": 9
+       "label": "Severity 9.8",
+       "points": 10
       }
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.012,
-     "cvss": 9.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113824",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-118286",
-     "headline": "Improper access control in Azure Site Recovery allows an unauthorized attacker to elevate privileges over a network",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.1",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.012,
-     "cvss": 9.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118286",
+     "epss": 0.011,
+     "cvss": 9.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-24300",
      "take": "",
      "action": ""
     }
    ],
-   "above": 1
+   "above": 7
   },
   "virtualization": {
    "label": "Virtualization & hypervisor",
    "blurb": "VMware, Proxmox, and the layer everything else runs on.",
    "items": [
     {
-     "id": "CVE-2026-133469",
-     "headline": "XO (Xen Orchestra) is a solution to visualize, manage, backup and delegate your XCP-ng (or XenServer) infrastructure",
-     "products": [
-      "xen orchestra",
-      "xen orchestra server"
-     ],
-     "score": 86,
-     "factors": [
-      {
-       "label": "Listed as actively exploited",
-       "points": 40
-      },
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.32",
-       "points": 6
-      },
-      {
-       "label": "Severity 9.8",
-       "points": 10
-      }
-     ],
-     "kev": true,
-     "ransomware": false,
-     "epss": 0.318,
-     "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469",
-     "take": "",
-     "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-    },
-    {
      "id": "CVE-2026-123903",
      "headline": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service",
      "products": [],
-     "score": 40,
+     "score": 42,
      "factors": [
       {
        "label": "Runs in this environment",
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.02",
-       "points": 0
+       "label": "Exploit likelihood 0.09",
+       "points": 2
       },
       {
        "label": "Severity 9.8",
@@ -456,7 +492,7 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.024,
+     "epss": 0.092,
      "cvss": 9.8,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
      "take": "",
@@ -517,33 +553,6 @@
      "action": ""
     },
     {
-     "id": "CVE-2026-105917",
-     "headline": "File Permission Vulnerability in RV3000 Log Monitor for VMware.\n\nThis issue affects RV3000 Log Monitor for VMware(CIM): before 98-09; RV3000 Log Monitor for ...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.00",
-       "points": 0
-      },
-      {
-       "label": "Severity 8.8",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.002,
-     "cvss": 8.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105917",
-     "take": "",
-     "action": ""
-    },
-    {
      "id": "CVE-2026-123912",
      "headline": "VMware ESXi, Workstation, and Fusion contain an out-of-bounds write vulnerability in the XHCI USB controller",
      "products": [],
@@ -567,38 +576,6 @@
      "epss": 0.005,
      "cvss": 9.3,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123912",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2023-5633",
-     "headline": "The reference count changes made as part of the CVE-2023-33951 and CVE-2023-33952 fixes exposed a use-after-free flaw in the way memory objects were handled ...",
-     "products": [
-      "codeready linux builder",
-      "codeready linux builder eus",
-      "codeready linux builder for arm64",
-      "linux kernel"
-     ],
-     "score": 38,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.00",
-       "points": 0
-      },
-      {
-       "label": "Severity 7.8",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.004,
-     "cvss": 7.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-5633",
      "take": "",
      "action": ""
     },
@@ -736,17 +713,10 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123913",
      "take": "",
      "action": ""
-    }
-   ],
-   "above": 1
-  },
-  "backup": {
-   "label": "Backup & recovery",
-   "blurb": "The systems ransomware crews hit before they encrypt anything.",
-   "items": [
+    },
     {
-     "id": "CVE-2026-81405",
-     "headline": "Nmap before 7.992 contains an uncontrolled resource consumption vulnerability in the Comm.ReceivePacket function of the NSE rpc.lua library, which buffers ON...",
+     "id": "CVE-2026-123908",
+     "headline": "VMware vCenter contains a local privilege escalation vulnerability due to a flaw in a vpxd service script.\u00a0Broadcom has evaluated the severity of this issue ...",
      "products": [],
      "score": 37,
      "factors": [
@@ -755,354 +725,89 @@
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.01",
+       "label": "Exploit likelihood 0.00",
        "points": 0
       },
       {
-       "label": "Severity 7.1",
+       "label": "Severity 6.7",
        "points": 7
       }
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.007,
-     "cvss": 7.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81405",
+     "epss": 0.004,
+     "cvss": 6.7,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123908",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-123914",
+     "headline": "VMware ESX contains a security bypass vulnerability due to improper protection of the host configuration store",
+     "products": [],
+     "score": 37,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.00",
+       "points": 0
+      },
+      {
+       "label": "Severity 6.7",
+       "points": 7
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.005,
+     "cvss": 6.7,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123914",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-123919",
+     "headline": "VMware Avi Load Balancer contains an insecure deserialization vulnerability",
+     "products": [],
+     "score": 37,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.00",
+       "points": 0
+      },
+      {
+       "label": "Severity 6.7",
+       "points": 7
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.004,
+     "cvss": 6.7,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123919",
      "take": "",
      "action": ""
     }
    ],
    "above": 0
   },
+  "backup": {
+   "label": "Backup & recovery",
+   "blurb": "The systems ransomware crews hit before they encrypt anything.",
+   "items": [],
+   "above": 0
+  },
   "msp-fleet": {
    "label": "MSP tooling",
    "blurb": "RMM and remote-support platforms with reach into every client.",
-   "items": [
-    {
-     "id": "CVE-2026-123167",
-     "headline": "SolarWinds Serv-U is affected by a privilege escalation vulnerability that, when exploited, can allow a domain administrator to access files that otherwise w...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.1",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.009,
-     "cvss": 9.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123167",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-123168",
-     "headline": "SolarWinds Serv-U is affected by an insufficient \nvalidation vulnerability that, when exploited, could lead \nto privilege escalation into the root user in Li...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.1",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.009,
-     "cvss": 9.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123168",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-123172",
-     "headline": "Solarwinds Serv-U is affected by a privilege escalation vulnerability that, when exploited, could lead to the escalation of privileges to root for Linux inst...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.1",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.009,
-     "cvss": 9.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123172",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-82313",
-     "headline": "SolarWinds Serv-U is affected by a business logic \nvulnerability that may allow access to a higher privileged\naccount, which can then be used to execute comm...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.03",
-       "points": 1
-      },
-      {
-       "label": "Severity 8.4",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.031,
-     "cvss": 8.4,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82313",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-82315",
-     "headline": "SolarWinds Serv-U is affected by another Time-of-Check \nto Time-of-Use (TOCTOU) vulnerability",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.1",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.007,
-     "cvss": 9.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82315",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-82316",
-     "headline": "SolarWinds Serv-U is affected by a Time-of-Check to \nTime-of-Use (TOCTOU) vulnerability",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.1",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.007,
-     "cvss": 9.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82316",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-82319",
-     "headline": "SolarWinds Serv-U is affected by a time-of-check to time-of-use (TOCTOU) vulnerability",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.1",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.009,
-     "cvss": 9.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82319",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-82320",
-     "headline": "SolarWinds Serv-U was found to be affected by another \ntype confusion vulnerability that may allow domain \nadministrators to escalate privileges to that of a...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.1",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.012,
-     "cvss": 9.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82320",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-82321",
-     "headline": "SolarWinds Serv-U was found to be affected by a type \nconfusion vulnerability that may allow domain \nadministrators to escalate privileges to that of a syste...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.1",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.012,
-     "cvss": 9.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82321",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-82322",
-     "headline": "SolarWinds Serv-U is affected by an Insecure Direct Object Reference (IDOR) vulnerability that allows a domain group administrator to bypass restrictions and...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.1",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.009,
-     "cvss": 9.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82322",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-123166",
-     "headline": "SolarWinds Serv-U fails to properly sanitize user-controlled arguments, which could allow the injection of \ncommands",
-     "products": [],
-     "score": 37,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 7.2",
-       "points": 7
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.013,
-     "cvss": 7.2,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123166",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-123173",
-     "headline": "SolarWinds Serv-U is affected by an out-of-bounds \nmemory read that could allow an attacker to disclose \ndata from server memory",
-     "products": [],
-     "score": 37,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 6.8",
-       "points": 7
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.007,
-     "cvss": 6.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123173",
-     "take": "",
-     "action": ""
-    }
-   ],
+   "items": [],
    "above": 0
   },
   "file-transfer": {
@@ -1110,315 +815,14 @@
    "blurb": "The category with the worst mass-extortion track record in the business.",
    "items": [
     {
-     "id": "CVE-2026-123167",
-     "headline": "SolarWinds Serv-U is affected by a privilege escalation vulnerability that, when exploited, can allow a domain administrator to access files that otherwise w...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.1",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.009,
-     "cvss": 9.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123167",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-123168",
-     "headline": "SolarWinds Serv-U is affected by an insufficient \nvalidation vulnerability that, when exploited, could lead \nto privilege escalation into the root user in Li...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.1",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.009,
-     "cvss": 9.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123168",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-123172",
-     "headline": "Solarwinds Serv-U is affected by a privilege escalation vulnerability that, when exploited, could lead to the escalation of privileges to root for Linux inst...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.1",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.009,
-     "cvss": 9.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123172",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-82313",
-     "headline": "SolarWinds Serv-U is affected by a business logic \nvulnerability that may allow access to a higher privileged\naccount, which can then be used to execute comm...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.03",
-       "points": 1
-      },
-      {
-       "label": "Severity 8.4",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.031,
-     "cvss": 8.4,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82313",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-82315",
-     "headline": "SolarWinds Serv-U is affected by another Time-of-Check \nto Time-of-Use (TOCTOU) vulnerability",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.1",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.007,
-     "cvss": 9.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82315",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-82316",
-     "headline": "SolarWinds Serv-U is affected by a Time-of-Check to \nTime-of-Use (TOCTOU) vulnerability",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.1",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.007,
-     "cvss": 9.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82316",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-82319",
-     "headline": "SolarWinds Serv-U is affected by a time-of-check to time-of-use (TOCTOU) vulnerability",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.1",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.009,
-     "cvss": 9.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82319",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-82320",
-     "headline": "SolarWinds Serv-U was found to be affected by another \ntype confusion vulnerability that may allow domain \nadministrators to escalate privileges to that of a...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.1",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.012,
-     "cvss": 9.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82320",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-82321",
-     "headline": "SolarWinds Serv-U was found to be affected by a type \nconfusion vulnerability that may allow domain \nadministrators to escalate privileges to that of a syste...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.1",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.012,
-     "cvss": 9.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82321",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-82322",
-     "headline": "SolarWinds Serv-U is affected by an Insecure Direct Object Reference (IDOR) vulnerability that allows a domain group administrator to bypass restrictions and...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.1",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.009,
-     "cvss": 9.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82322",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-123166",
-     "headline": "SolarWinds Serv-U fails to properly sanitize user-controlled arguments, which could allow the injection of \ncommands",
+     "id": "CVE-2026-126783",
+     "headline": "Fortra's Globalscape EFT uses a predictable pseudo-random number generator when creating web authentication and session-related tokens",
      "products": [],
      "score": 37,
      "factors": [
       {
        "label": "Runs in this environment",
        "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 7.2",
-       "points": 7
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.013,
-     "cvss": 7.2,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123166",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-123173",
-     "headline": "SolarWinds Serv-U is affected by an out-of-bounds \nmemory read that could allow an attacker to disclose \ndata from server memory",
-     "products": [],
-     "score": 37,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
       },
       {
        "label": "Severity 6.8",
@@ -1427,9 +831,9 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.007,
+     "epss": 0.0,
      "cvss": 6.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123173",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126783",
      "take": "",
      "action": ""
     }
@@ -1441,33 +845,6 @@
    "blurb": "Confluence, Jenkins, GitLab, and the internal tools nobody patches.",
    "items": [
     {
-     "id": "CVE-2026-104998",
-     "headline": "The Product Input Fields for WooCommerce plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 2.1.0 via the proc...",
-     "products": [],
-     "score": 40,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.8",
-       "points": 10
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.013,
-     "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104998",
-     "take": "",
-     "action": ""
-    },
-    {
      "id": "CVE-2026-106125",
      "headline": "The Sneeit Framework plugin for WordPress is vulnerable to Remote Code Execution in versions up to, and including, 8.7 via the 'callback' parameter of the sn...",
      "products": [],
@@ -1478,7 +855,7 @@
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.01",
+       "label": "Exploit likelihood 0.02",
        "points": 0
       },
       {
@@ -1488,69 +865,15 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.012,
+     "epss": 0.017,
      "cvss": 9.8,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106125",
      "take": "",
      "action": ""
     },
     {
-     "id": "CVE-2026-115867",
-     "headline": "The Database for Contact Form 7, WPforms, Elementor forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 1...",
-     "products": [],
-     "score": 40,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.8",
-       "points": 10
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.009,
-     "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115867",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-136835",
-     "headline": "Jenkins Script Security Plugin 1436.v1082791135e4 and earlier does not reject @Builder annotations whose builderStrategy member names an arbitrary class when...",
-     "products": [],
-     "score": 40,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.9",
-       "points": 10
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.012,
-     "cvss": 9.9,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136835",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-113774",
-     "headline": "The Schema & Structured Data for WP & AMP plugin for WordPress is vulnerable to PHP Object Injection in versions up to, and including, 1.68",
+     "id": "CVE-2026-124802",
+     "headline": "The Dilemma Lite WordPress plugin through 1.1.1 does not sanitise or escape the choices of dilemmas submitted by visitors before outputting them in the admin...",
      "products": [],
      "score": 39,
      "factors": [
@@ -1559,7 +882,7 @@
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.01",
+       "label": "Exploit likelihood 0.00",
        "points": 0
       },
       {
@@ -1569,36 +892,9 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.005,
+     "epss": 0.003,
      "cvss": 8.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113774",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-133951",
-     "headline": "The Simple Membership plugin for WordPress is vulnerable to Privilege Escalation in versions up to, and including, 4.8.9 This is due to the site-wide signing...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.1",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.007,
-     "cvss": 9.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133951",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124802",
      "take": "",
      "action": ""
     },
@@ -1630,29 +926,6 @@
      "action": ""
     },
     {
-     "id": "CVE-2026-134987",
-     "headline": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in Nickboss WordPress File Upload wp-file-upload allows Path Tra...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Severity 8.6",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.0,
-     "cvss": 8.6,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134987",
-     "take": "",
-     "action": ""
-    },
-    {
      "id": "CVE-2026-135641",
      "headline": "The WP Job Portal \u2013 AI-Powered Recruitment System for Company or Job Board website plugin for WordPress is vulnerable to Authentication Bypass leading to Acc...",
      "products": [],
@@ -1680,10 +953,10 @@
      "action": ""
     },
     {
-     "id": "CVE-2026-136240",
-     "headline": "The PDF Invoice for WooCommerce + Drag and Drop Template Builder plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and includ...",
+     "id": "CVE-2026-109586",
+     "headline": "The WP STAGING \u2013 Backups & Restore, Migration & Clone Plugin \u2013 Cloud Backups, Scheduled Backups plugin for WordPress is vulnerable to Authorization Bypass in...",
      "products": [],
-     "score": 39,
+     "score": 38,
      "factors": [
       {
        "label": "Runs in this environment",
@@ -1694,23 +967,185 @@
        "points": 0
       },
       {
-       "label": "Severity 9.1",
-       "points": 9
+       "label": "Severity 7.5",
+       "points": 8
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.005,
+     "cvss": 7.5,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109586",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-119071",
+     "headline": "The W3 Total Cache plugin for WordPress is vulnerable to unauthorized File Deletion in all versions up to, and including, 2.11.0 via the `ajax_revert()` AJAX...",
+     "products": [],
+     "score": 38,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.1",
+       "points": 8
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.008,
+     "cvss": 8.1,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119071",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-123654",
+     "headline": "Themify Base WordPress theme through 1.2.4 does not perform capability checks on its option save and read AJAX actions, which are protected only by a generic...",
+     "products": [],
+     "score": 38,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.00",
+       "points": 0
+      },
+      {
+       "label": "Severity 7.5",
+       "points": 8
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.002,
+     "cvss": 7.5,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123654",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-130331",
+     "headline": "The WP Statistics \u2013 Simple, privacy-friendly Google Analytics alternative plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, a...",
+     "products": [],
+     "score": 38,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 7.5",
+       "points": 8
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.015,
+     "cvss": 7.5,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130331",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-131688",
+     "headline": "The Secure MCP Server for Claude, ChatGPT, Gemini, Cursor and other AI Agents plugin for WordPress is vulnerable to authorization bypass in all versions up t...",
+     "products": [],
+     "score": 38,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.1",
+       "points": 8
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.006,
+     "cvss": 8.1,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131688",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-134827",
+     "headline": "Lightdash before 3.212.0 contains an insufficiently protected credentials vulnerability in getGitlabInstallationRepoReadAccess that sends the organization Gi...",
+     "products": [],
+     "score": 38,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.00",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.3",
+       "points": 8
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.004,
+     "cvss": 8.3,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134827",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-135151",
+     "headline": "The Download Manager plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 3.3.78 via the 'file[page_template]' pa...",
+     "products": [],
+     "score": 38,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 7.5",
+       "points": 8
       }
      ],
      "kev": false,
      "ransomware": false,
      "epss": 0.01,
-     "cvss": 9.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136240",
+     "cvss": 7.5,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135151",
      "take": "",
      "action": ""
     },
     {
-     "id": "CVE-2026-136834",
-     "headline": "Sandbox protection in Jenkins Pipeline: Groovy Plugin 4403.v471713a_cea_19 and earlier can be circumvented through interface field initializers, allowing att...",
+     "id": "CVE-2026-135616",
+     "headline": "The W3 Total Cache plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.11.0 via deserialization of untrusted i...",
      "products": [],
-     "score": 39,
+     "score": 38,
      "factors": [
       {
        "label": "Runs in this environment",
@@ -1721,42 +1156,15 @@
        "points": 0
       },
       {
-       "label": "Severity 8.8",
-       "points": 9
+       "label": "Severity 7.5",
+       "points": 8
       }
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.01,
-     "cvss": 8.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136834",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-136837",
-     "headline": "Jenkins Warnings Plugin 13.10251.va_452d3553728 through 13.10365.v85cd7a_c8110b_ (both inclusive) allows defining inline Groovy parsers whose Groovy scripts ...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 8.8",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.011,
-     "cvss": 8.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136837",
+     "epss": 0.007,
+     "cvss": 7.5,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135616",
      "take": "",
      "action": ""
     }
