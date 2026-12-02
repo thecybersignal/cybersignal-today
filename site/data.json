@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-02T07:26:50+00:00",
+ "generated": "2026-12-02T10:28:23+00:00",
  "window_hours": 72,
- "scanned": 4638,
+ "scanned": 4804,
  "cutline": 60,
  "segments": {
   "edge-vpn": {
@@ -1300,6 +1300,29 @@
      "action": ""
     },
     {
+     "id": "CVE-2026-119231",
+     "headline": "The 3D Print Pricing Calculator plugin for WordPress is vulnerable to limited file deletion due to insufficient file path validation in the ppc3d_handle_file...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 9.1",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 9.1,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119231",
+     "take": "",
+     "action": ""
+    },
+    {
      "id": "CVE-2026-123068",
      "headline": "The Front User Submit  WordPress plugin before 5.1.0 does not validate the content of files uploaded through one of its unauthenticated endpoints and later s...",
      "products": [],
@@ -1323,33 +1346,6 @@
      "epss": 0.003,
      "cvss": 8.8,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123068",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-124802",
-     "headline": "The Dilemma Lite WordPress plugin through 1.1.1 does not sanitise or escape the choices of dilemmas submitted by visitors before outputting them in the admin...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 8.8",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.006,
-     "cvss": 8.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124802",
      "take": "",
      "action": ""
     }
