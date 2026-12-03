@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-02T10:28:23+00:00",
+ "generated": "2026-12-03T12:11:09+00:00",
  "window_hours": 72,
- "scanned": 4804,
+ "scanned": 6920,
  "cutline": 60,
  "segments": {
   "edge-vpn": {
@@ -37,33 +37,6 @@
      "epss": 0.048,
      "cvss": 6.8,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2009-2631",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-126256",
-     "headline": "A out-of-bounds read vulnerability in Fortinet FortiOS 8.0.0 through 8.0.1, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2.0 through ...",
-     "products": [],
-     "score": 37,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 7.4",
-       "points": 7
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.005,
-     "cvss": 7.4,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126256",
      "take": "",
      "action": ""
     },
@@ -391,7 +364,7 @@
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.08",
+       "label": "Exploit likelihood 0.09",
        "points": 2
       },
       {
@@ -401,7 +374,7 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.085,
+     "epss": 0.09,
      "cvss": 9.8,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116928",
      "take": "",
@@ -498,13 +471,13 @@
      "action": ""
     },
     {
-     "id": "CVE-2026-119958",
-     "headline": "Out-of-bounds write in Windows LDAP - Lightweight Directory Access Protocol allows an unauthorized attacker to execute code over a network",
+     "id": "CVE-2026-116945",
+     "headline": "Heap-based buffer overflow in SQL Server allows an unauthorized attacker to execute code over a network",
      "products": [
-      "windows 10 1607",
-      "windows 10 1809",
-      "windows 10 21h2",
-      "windows 10 22h2"
+      "sql server 2017",
+      "sql server 2019",
+      "sql server 2022",
+      "sql server 2025"
      ],
      "score": 40,
      "factors": [
@@ -513,7 +486,7 @@
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.02",
+       "label": "Exploit likelihood 0.01",
        "points": 0
       },
       {
@@ -523,9 +496,9 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.016,
+     "epss": 0.012,
      "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119958",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116945",
      "take": "",
      "action": ""
     }
@@ -536,6 +509,45 @@
    "label": "Virtualization & hypervisor",
    "blurb": "VMware, Proxmox, and the layer everything else runs on.",
    "items": [
+    {
+     "id": "CVE-2021-21975",
+     "headline": "Server Side Request Forgery in vRealize Operations Manager API (CVE-2021-21975) prior to 8.4 may allow a malicious actor with network access to the vRealize ...",
+     "products": [
+      "cloud foundation",
+      "vrealize operations manager",
+      "vrealize suite lifecycle manager"
+     ],
+     "score": 109,
+     "factors": [
+      {
+       "label": "Listed as actively exploited",
+       "points": 40
+      },
+      {
+       "label": "Used in ransomware campaigns",
+       "points": 15
+      },
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.78",
+       "points": 16
+      },
+      {
+       "label": "Severity 7.5",
+       "points": 8
+      }
+     ],
+     "kev": true,
+     "ransomware": true,
+     "epss": 0.78,
+     "cvss": 7.5,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-21975",
+     "take": "",
+     "action": "Apply updates per vendor instructions."
+    },
     {
      "id": "CVE-2026-133469",
      "headline": "XO (Xen Orchestra) is a solution to visualize, manage, backup and delegate your XCP-ng (or XenServer) infrastructure",
@@ -843,36 +855,9 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123907",
      "take": "",
      "action": ""
-    },
-    {
-     "id": "CVE-2026-123913",
-     "headline": "VMware ESX contains a stack-based buffer-overflow vulnerability in the VMkernel",
-     "products": [],
-     "score": 38,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.00",
-       "points": 0
-      },
-      {
-       "label": "Severity 8.2",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.004,
-     "cvss": 8.2,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123913",
-     "take": "",
-     "action": ""
     }
    ],
-   "above": 1
+   "above": 2
   },
   "backup": {
    "label": "Backup & recovery",
@@ -912,6 +897,167 @@
      "action": ""
     },
     {
+     "id": "CVE-2026-125688",
+     "headline": "An out-of-bounds write in the screen-image decoder of TeamViewer Full Client for Linux prior to version 15.84 allows a remote attacker to corrupt heap memory...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 8.8",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 8.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125688",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-125689",
+     "headline": "An out-of-bounds write vulnerability in TeamViewer Full Client prior to version 15.84 has been identified in the viewer-side frame decoding functionality",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 8.8",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 8.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125689",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-76812",
+     "headline": "CKAN MCP Server is a tool for querying CKAN open data portals",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 9.3",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 9.3,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76812",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-111586",
+     "headline": "Improper limitation of a pathname to a restricted directory in the remote file transfer functionality of TeamViewer Full Client and TeamViewer Host for Linux...",
+     "products": [],
+     "score": 38,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 7.5",
+       "points": 8
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 7.5,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111586",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-125686",
+     "headline": "Improper validation of user-supplied pointers and uninitialized output data in the TeamViewer Audio kernel driver (TV_Audio.sys) in TeamViewer Full Client an...",
+     "products": [],
+     "score": 38,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 7.8",
+       "points": 8
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 7.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125686",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-92373",
+     "headline": "Improper access control in the local inter-process communication (IPC) interface of TeamViewer Remote Management Backup Add-on for Windows prior to version 2...",
+     "products": [],
+     "score": 38,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 7.5",
+       "points": 8
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 7.5,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92373",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-125687",
+     "headline": "Improper access control in the local inter-process communication (IPC) interface of the TeamViewer Service (TeamViewer_Service.exe) in TeamViewer Full Client...",
+     "products": [],
+     "score": 37,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 7.0",
+       "points": 7
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 7.0,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125687",
+     "take": "",
+     "action": ""
+    },
+    {
      "id": "CVE-2026-82317",
      "headline": "SolarWinds Serv-U is affected by a stored cross-site \nscripting vulnerability",
      "products": [],
@@ -946,6 +1092,29 @@
    "blurb": "The category with the worst mass-extortion track record in the business.",
    "items": [
     {
+     "id": "CVE-2026-125618",
+     "headline": "IBM Aspera HTTP Gateway 1.4.1 through 2.3.5 could allow an unauthenticated user to execute arbitrary commands with elevated privileges on the system due to i...",
+     "products": [],
+     "score": 40,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 9.8",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 9.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125618",
+     "take": "",
+     "action": ""
+    },
+    {
      "id": "CVE-2026-123167",
      "headline": "SolarWinds Serv-U is affected by a privilege escalation vulnerability that, when exploited, can allow a domain administrator to access files that otherwise w...",
      "products": [],
@@ -969,6 +1138,29 @@
      "epss": 0.009,
      "cvss": 9.1,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123167",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-18543",
+     "headline": "GoAnywhere MFT contains a stored cross-site scripting (XSS) vulnerability in the Recent Web User Logins dashboard gadget",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 9.3",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 9.3,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18543",
      "take": "",
      "action": ""
     },
@@ -1135,7 +1327,7 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.007,
+     "epss": 0.01,
      "cvss": 9.8,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124997",
      "take": "",
@@ -1152,7 +1344,7 @@
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.00",
+       "label": "Exploit likelihood 0.01",
        "points": 0
       },
       {
@@ -1162,9 +1354,32 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.003,
+     "epss": 0.007,
      "cvss": 9.8,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125896",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-126756",
+     "headline": "The Listdom: AI-powered Business Directory with Classifieds Ads Listings plugin for WordPress is vulnerable to Deserialization of Untrusted Data in all versi...",
+     "products": [],
+     "score": 40,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 9.8",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 9.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126756",
      "take": "",
      "action": ""
     },
@@ -1179,7 +1394,7 @@
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.00",
+       "label": "Exploit likelihood 0.01",
        "points": 0
       },
       {
@@ -1189,7 +1404,7 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.003,
+     "epss": 0.009,
      "cvss": 9.8,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127024",
      "take": "",
@@ -1206,7 +1421,7 @@
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.00",
+       "label": "Exploit likelihood 0.01",
        "points": 0
       },
       {
@@ -1216,7 +1431,7 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.003,
+     "epss": 0.009,
      "cvss": 9.8,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128856",
      "take": "",
@@ -1225,6 +1440,33 @@
     {
      "id": "CVE-2026-128857",
      "headline": "The Web To Print Shop : uDraw WordPress plugin through 3.4.0 does not restrict the source URL, destination path or file type when an unauthenticated AJAX act...",
+     "products": [],
+     "score": 40,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.8",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.011,
+     "cvss": 9.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128857",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-131965",
+     "headline": "The ActivityPub WordPress plugin before 9.4.4 does not properly validate the remote media it caches when displaying comments, allowing unauthenticated users ...",
      "products": [],
      "score": 40,
      "factors": [
@@ -1243,17 +1485,17 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.004,
+     "epss": 0.002,
      "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128857",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131965",
      "take": "",
      "action": ""
     },
     {
-     "id": "CVE-2026-113774",
-     "headline": "The Schema & Structured Data for WP & AMP plugin for WordPress is vulnerable to PHP Object Injection in versions up to, and including, 1.68",
+     "id": "CVE-2026-136835",
+     "headline": "Jenkins Script Security Plugin 1436.v1082791135e4 and earlier does not reject @Builder annotations whose builderStrategy member names an arbitrary class when...",
      "products": [],
-     "score": 39,
+     "score": 40,
      "factors": [
       {
        "label": "Runs in this environment",
@@ -1264,88 +1506,38 @@
        "points": 0
       },
       {
-       "label": "Severity 8.8",
-       "points": 9
+       "label": "Severity 9.9",
+       "points": 10
       }
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.005,
-     "cvss": 8.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113774",
+     "epss": 0.015,
+     "cvss": 9.9,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136835",
      "take": "",
      "action": ""
     },
     {
-     "id": "CVE-2026-119067",
-     "headline": "The Uploadcare File Uploader and Adaptive Delivery plugin for WordPress is vulnerable to Arbitrary File Upload in versions up to, and including, 3.1.0",
+     "id": "CVE-2026-141455",
+     "headline": "The WP Event Aggregator: Import Eventbrite events, Meetup events, social events and any iCal Events into Event Calendar plugin for WordPress is vulnerable to...",
      "products": [],
-     "score": 39,
+     "score": 40,
      "factors": [
       {
        "label": "Runs in this environment",
        "points": 30
       },
       {
-       "label": "Severity 8.8",
-       "points": 9
+       "label": "Severity 9.8",
+       "points": 10
       }
      ],
      "kev": false,
      "ransomware": false,
      "epss": 0.0,
-     "cvss": 8.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119067",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-119231",
-     "headline": "The 3D Print Pricing Calculator plugin for WordPress is vulnerable to limited file deletion due to insufficient file path validation in the ppc3d_handle_file...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Severity 9.1",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.0,
-     "cvss": 9.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119231",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-123068",
-     "headline": "The Front User Submit  WordPress plugin before 5.1.0 does not validate the content of files uploaded through one of its unauthenticated endpoints and later s...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.00",
-       "points": 0
-      },
-      {
-       "label": "Severity 8.8",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.003,
-     "cvss": 8.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123068",
+     "cvss": 9.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455",
      "take": "",
      "action": ""
     }
