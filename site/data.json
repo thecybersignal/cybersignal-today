@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-03T14:48:12+00:00",
+ "generated": "2026-12-04T18:35:34+00:00",
  "window_hours": 72,
- "scanned": 5969,
+ "scanned": 5527,
  "cutline": 60,
  "segments": {
   "edge-vpn": {
@@ -9,44 +9,50 @@
    "blurb": "VPN concentrators, SSL gateways, and anything you publish to the internet.",
    "items": [
     {
-     "id": "CVE-2009-2631",
-     "headline": "Multiple clientless SSL VPN products that run in web browsers, including Stonesoft StoneGate; Cisco ASA; SonicWALL E-Class SSL VPN and SonicWALL SSL VPN; Saf...",
+     "id": "CVE-2020-3580",
+     "headline": "Multiple vulnerabilities in the web services interface of Cisco Adaptive Security Appliance (ASA) Software and Cisco Firepower Threat Defense (FTD) Software ...",
      "products": [
-      "adaptive security appliance",
-      "e-class ssl vpn",
-      "safenet securewire access gateway",
-      "ssl vpn"
+      "adaptive security appliance software",
+      "secure firewall threat defense"
      ],
-     "score": 38,
+     "score": 108,
      "factors": [
+      {
+       "label": "Listed as actively exploited",
+       "points": 40
+      },
+      {
+       "label": "Used in ransomware campaigns",
+       "points": 15
+      },
       {
        "label": "Runs in this environment",
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.05",
-       "points": 1
+       "label": "Exploit likelihood 0.86",
+       "points": 17
       },
       {
-       "label": "Severity 6.8",
-       "points": 7
+       "label": "Severity 6.1",
+       "points": 6
       }
      ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.048,
-     "cvss": 6.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2009-2631",
+     "kev": true,
+     "ransomware": true,
+     "epss": 0.856,
+     "cvss": 6.1,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-3580",
      "take": "",
-     "action": ""
+     "action": "Apply updates per vendor instructions."
     },
     {
-     "id": "CVE-2026-59839",
-     "headline": "A improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiOS 7.6.0 through 7.6.6, FortiOS 7.4.0 through...",
+     "id": "CVE-2020-3581",
+     "headline": "Multiple vulnerabilities in the web services interface of Cisco Adaptive Security Appliance (ASA) Software and Cisco Firepower Threat Defense (FTD) Software ...",
      "products": [
-      "fortios",
-      "fortipam",
-      "fortiproxy"
+      "adaptive security appliance software",
+      "firepower threat defense",
+      "secure firewall threat defense"
      ],
      "score": 36,
      "factors": [
@@ -55,35 +61,93 @@
        "points": 30
       },
       {
-       "label": "Severity 5.5",
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 6.1",
        "points": 6
       }
      ],
      "kev": false,
      "ransomware": false,
+     "epss": 0.012,
+     "cvss": 6.1,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-3581",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2020-3582",
+     "headline": "Multiple vulnerabilities in the web services interface of Cisco Adaptive Security Appliance (ASA) Software and Cisco Firepower Threat Defense (FTD) Software ...",
+     "products": [
+      "adaptive security appliance software",
+      "firepower threat defense",
+      "secure firewall threat defense"
+     ],
+     "score": 36,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 6.1",
+       "points": 6
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.012,
+     "cvss": 6.1,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-3582",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-106175",
+     "headline": "A Double Free vulnerability [CWE-415] vulnerability in Fortinet FortiOS 7.6.0 through 7.6.9, FortiOS 7.4 all versions, FortiOS 7.2 all versions, FortiProxy 7...",
+     "products": [],
+     "score": 32,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 2.3",
+       "points": 2
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
      "epss": 0.0,
-     "cvss": 5.5,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59839",
+     "cvss": 2.3,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106175",
      "take": "",
      "action": ""
     }
    ],
-   "above": 0
+   "above": 1
   },
   "microsoft-smb": {
    "label": "Microsoft-first shop",
    "blurb": "Windows Server, Exchange, Entra, and the Microsoft 365 estate.",
    "items": [
     {
-     "id": "CVE-2026-21510",
-     "headline": "Protection mechanism failure in Windows Shell allows an unauthorized attacker to bypass a security feature over a network",
+     "id": "CVE-2026-111497",
+     "headline": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthe...",
      "products": [
-      "windows 10 1607",
-      "windows 10 1809",
-      "windows 10 21h2",
-      "windows 10 22h2"
+      "arrow",
+      "brotli",
+      "bun",
+      "p7zip"
      ],
-     "score": 91,
+     "score": 99,
      "factors": [
       {
        "label": "Listed as actively exploited",
@@ -94,32 +158,29 @@
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.61",
-       "points": 12
+       "label": "Exploit likelihood 1.00",
+       "points": 20
       },
       {
-       "label": "Severity 8.8",
+       "label": "Severity 9.2",
        "points": 9
       }
      ],
      "kev": true,
      "ransomware": false,
-     "epss": 0.612,
-     "cvss": 8.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510",
+     "epss": 1.0,
+     "cvss": 9.2,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497",
      "take": "",
-     "action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable."
+     "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
     },
     {
-     "id": "CVE-2026-21513",
-     "headline": "Protection mechanism failure in MSHTML Framework allows an unauthorized attacker to bypass a security feature over a network",
+     "id": "CVE-2020-17144",
+     "headline": "Microsoft Exchange Remote Code Execution Vulnerability",
      "products": [
-      "windows 10 1607",
-      "windows 10 1809",
-      "windows 10 21h2",
-      "windows 10 22h2"
+      "exchange server"
      ],
-     "score": 82,
+     "score": 85,
      "factors": [
       {
        "label": "Listed as actively exploited",
@@ -130,297 +191,30 @@
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.16",
-       "points": 3
+       "label": "Exploit likelihood 0.37",
+       "points": 7
       },
       {
-       "label": "Severity 8.8",
-       "points": 9
-      }
-     ],
-     "kev": true,
-     "ransomware": false,
-     "epss": 0.159,
-     "cvss": 8.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513",
-     "take": "",
-     "action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable."
-    },
-    {
-     "id": "CVE-2026-21519",
-     "headline": "Access of resource using incompatible type ('type confusion') in Desktop Window Manager allows an authorized attacker to elevate privileges locally",
-     "products": [
-      "windows 10 1607",
-      "windows 10 1809",
-      "windows 10 21h2",
-      "windows 10 22h2"
-     ],
-     "score": 79,
-     "factors": [
-      {
-       "label": "Listed as actively exploited",
-       "points": 40
-      },
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.03",
-       "points": 1
-      },
-      {
-       "label": "Severity 7.8",
+       "label": "Severity 8.4",
        "points": 8
       }
      ],
      "kev": true,
      "ransomware": false,
-     "epss": 0.026,
-     "cvss": 7.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519",
+     "epss": 0.365,
+     "cvss": 8.4,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-17144",
      "take": "",
-     "action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable."
+     "action": "Apply updates per vendor instructions."
     },
     {
-     "id": "CVE-2026-21533",
-     "headline": "Improper privilege management in Windows Remote Desktop allows an authorized attacker to elevate privileges locally",
+     "id": "CVE-2026-105016",
+     "headline": "Heap-based buffer overflow in Microsoft QUIC allows an unauthorized attacker to execute code over a network",
      "products": [
-      "windows 10 1607",
-      "windows 10 1809",
-      "windows 10 21h2",
-      "windows 10 22h2"
-     ],
-     "score": 79,
-     "factors": [
-      {
-       "label": "Listed as actively exploited",
-       "points": 40
-      },
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.04",
-       "points": 1
-      },
-      {
-       "label": "Severity 7.8",
-       "points": 8
-      }
-     ],
-     "kev": true,
-     "ransomware": false,
-     "epss": 0.043,
-     "cvss": 7.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533",
-     "take": "",
-     "action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable."
-    },
-    {
-     "id": "CVE-2026-20805",
-     "headline": "Exposure of sensitive information to an unauthorized actor in Desktop Window Manager allows an authorized attacker to disclose information locally",
-     "products": [
-      "windows 10 1607",
-      "windows 10 1809",
-      "windows 10 21h2",
-      "windows 10 22h2"
-     ],
-     "score": 77,
-     "factors": [
-      {
-       "label": "Listed as actively exploited",
-       "points": 40
-      },
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.07",
-       "points": 1
-      },
-      {
-       "label": "Severity 5.5",
-       "points": 6
-      }
-     ],
-     "kev": true,
-     "ransomware": false,
-     "epss": 0.075,
-     "cvss": 5.5,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20805",
-     "take": "",
-     "action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable."
-    },
-    {
-     "id": "CVE-2026-21525",
-     "headline": "Null pointer dereference in Windows Remote Access Connection Manager allows an unauthorized attacker to deny service locally",
-     "products": [
-      "windows 10 1607",
-      "windows 10 1809",
-      "windows 10 21h2",
-      "windows 10 22h2"
-     ],
-     "score": 77,
-     "factors": [
-      {
-       "label": "Listed as actively exploited",
-       "points": 40
-      },
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.05",
-       "points": 1
-      },
-      {
-       "label": "Severity 6.2",
-       "points": 6
-      }
-     ],
-     "kev": true,
-     "ransomware": false,
-     "epss": 0.05,
-     "cvss": 6.2,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525",
-     "take": "",
-     "action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable."
-    },
-    {
-     "id": "CVE-2026-45498",
-     "headline": "Uncontrolled resource consumption in Microsoft Defender allows an unauthorized attacker to deny service locally",
-     "products": [
-      "defender antimalware platform"
-     ],
-     "score": 77,
-     "factors": [
-      {
-       "label": "Listed as actively exploited",
-       "points": 40
-      },
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.13",
-       "points": 3
-      },
-      {
-       "label": "Severity 4.0",
-       "points": 4
-      }
-     ],
-     "kev": true,
-     "ransomware": false,
-     "epss": 0.128,
-     "cvss": 4.0,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45498",
-     "take": "",
-     "action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable."
-    },
-    {
-     "id": "CVE-2026-116928",
-     "headline": "Out-of-bounds write in Microsoft Windows Search Component allows an unauthorized attacker to execute code over a network",
-     "products": [
-      "windows 10 1607",
-      "windows 10 1809",
-      "windows 10 21h2",
-      "windows 10 22h2"
-     ],
-     "score": 42,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.09",
-       "points": 2
-      },
-      {
-       "label": "Severity 9.8",
-       "points": 10
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.09,
-     "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116928",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2015-0701",
-     "headline": "Cisco UCS Central Software before 1.3(1a) allows remote attackers to execute arbitrary commands via a crafted HTTP request, aka Bug ID CSCut46961",
-     "products": [
-      "ucs central software"
-     ],
-     "score": 41,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.04",
-       "points": 1
-      },
-      {
-       "label": "Severity 10.0",
-       "points": 10
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.045,
-     "cvss": 10.0,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-0701",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2024-3566",
-     "headline": "A command inject vulnerability allows an attacker to perform command injection on Windows applications that indirectly depend on the CreateProcess function w...",
-     "products": [
-      "node.js",
-      "php",
-      "process library",
+      ".net",
+      "visual studio 2022",
+      "visual studio 2026",
       "windows"
-     ],
-     "score": 41,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.07",
-       "points": 1
-      },
-      {
-       "label": "Severity 9.8",
-       "points": 10
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.068,
-     "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3566",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2016-1352",
-     "headline": "Cisco Unified Computing System (UCS) Central Software 1.3(1b) and earlier allows remote attackers to execute arbitrary OS commands via a crafted HTTP request...",
-     "products": [
-      "ucs central software"
      ],
      "score": 40,
      "factors": [
@@ -439,9 +233,40 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.022,
+     "epss": 0.017,
      "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-1352",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105016",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-112732",
+     "headline": "Double free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network",
+     "products": [
+      "365 apps",
+      "office 2021",
+      "office 2024"
+     ],
+     "score": 40,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.8",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.013,
+     "cvss": 9.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112732",
      "take": "",
      "action": ""
     },
@@ -476,9 +301,218 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116945",
      "take": "",
      "action": ""
+    },
+    {
+     "id": "CVE-2026-118285",
+     "headline": "Server-side request forgery in Azure Machine Learning allows an authorized attacker to elevate privileges over a network",
+     "products": [
+      "azure machine learning"
+     ],
+     "score": 40,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.6",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.007,
+     "cvss": 9.6,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118285",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-118743",
+     "headline": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network",
+     "products": [],
+     "score": 40,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.6",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.011,
+     "cvss": 9.6,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118743",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-120779",
+     "headline": "Improper control of generation of code ('code injection') in Visual Studio Code allows an unauthorized attacker to execute code over a network",
+     "products": [
+      "visual studio code"
+     ],
+     "score": 40,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.6",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.008,
+     "cvss": 9.6,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120779",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-123342",
+     "headline": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code ex...",
+     "products": [
+      "campaign",
+      "linux kernel",
+      "windows"
+     ],
+     "score": 40,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.9",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.009,
+     "cvss": 9.9,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123342",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-123721",
+     "headline": "Adobe Campaign Classic (ACC) is affected by an Incorrect Authorization vulnerability that could result in privilege escalation",
+     "products": [
+      "campaign",
+      "linux kernel",
+      "windows"
+     ],
+     "score": 40,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.6",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.007,
+     "cvss": 9.6,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123721",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-123722",
+     "headline": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code ex...",
+     "products": [
+      "campaign",
+      "linux kernel",
+      "windows"
+     ],
+     "score": 40,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.9",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.011,
+     "cvss": 9.9,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123722",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-123723",
+     "headline": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code ex...",
+     "products": [
+      "campaign",
+      "linux kernel",
+      "windows"
+     ],
+     "score": 40,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.9",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.011,
+     "cvss": 9.9,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123723",
+     "take": "",
+     "action": ""
     }
    ],
-   "above": 7
+   "above": 2
   },
   "virtualization": {
    "label": "Virtualization & hypervisor",
@@ -616,60 +650,6 @@
      "action": ""
     },
     {
-     "id": "CVE-2026-123910",
-     "headline": "ESX contains a heap out-of-bounds write vulnerability in the I/O filter service",
-     "products": [],
-     "score": 40,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.8",
-       "points": 10
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.014,
-     "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123910",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-123911",
-     "headline": "ESX contains a use-after-free vulnerability in the I/O filter service",
-     "products": [],
-     "score": 40,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.8",
-       "points": 10
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.014,
-     "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123911",
-     "take": "",
-     "action": ""
-    },
-    {
      "id": "CVE-2026-105917",
      "headline": "File Permission Vulnerability in RV3000 Log Monitor for VMware.\n\nThis issue affects RV3000 Log Monitor for VMware(CIM): before 98-09; RV3000 Log Monitor for ...",
      "products": [],
@@ -693,33 +673,6 @@
      "epss": 0.002,
      "cvss": 8.8,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105917",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-123912",
-     "headline": "VMware ESXi, Workstation, and Fusion contain an out-of-bounds write vulnerability in the XHCI USB controller",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.3",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.005,
-     "cvss": 9.3,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123912",
      "take": "",
      "action": ""
     },
@@ -830,6 +783,79 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123907",
      "take": "",
      "action": ""
+    },
+    {
+     "id": "CVE-2026-82170",
+     "headline": "Dell Virtual Storage Integrator for VMware vSphere Web Client, versions prior to 10.12.0.0, contains a Server-Side Request Forgery SSRF vulnerability in http...",
+     "products": [],
+     "score": 38,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 7.7",
+       "points": 8
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.006,
+     "cvss": 7.7,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82170",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-123916",
+     "headline": "VMware ESX, Workstation, and Fusion contains a denial-of-service vulnerability in guest RPC",
+     "products": [],
+     "score": 36,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 5.5",
+       "points": 6
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 5.5,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123916",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-123918",
+     "headline": "VMware Tools contains a denial-of-service vulnerability in VGAuth service",
+     "products": [],
+     "score": 36,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 5.5",
+       "points": 6
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 5.5,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123918",
+     "take": "",
+     "action": ""
     }
    ],
    "above": 2
@@ -837,8 +863,340 @@
   "backup": {
    "label": "Backup & recovery",
    "blurb": "The systems ransomware crews hit before they encrypt anything.",
-   "items": [],
-   "above": 0
+   "items": [
+    {
+     "id": "CVE-2026-87887",
+     "headline": "Sensitive information disclosure due to improper authorization",
+     "products": [
+      "acronis backup",
+      "linux kernel"
+     ],
+     "score": 78,
+     "factors": [
+      {
+       "label": "Listed as actively exploited",
+       "points": 40
+      },
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.02",
+       "points": 0
+      },
+      {
+       "label": "Severity 7.5",
+       "points": 8
+      }
+     ],
+     "kev": true,
+     "ransomware": false,
+     "epss": 0.018,
+     "cvss": 7.5,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+     "take": "",
+     "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+    },
+    {
+     "id": "CVE-2026-108144",
+     "headline": "A vulnerability in Veeam Backup & Replication allows an unauthenticated remote attacker to obtain Backup Administrator privileges on a Windows-based backup s...",
+     "products": [],
+     "score": 40,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.5",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.005,
+     "cvss": 9.5,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108144",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-105479",
+     "headline": "A vulnerability in the Veeam Updater component of Veeam Backup & Replication on Linux-based backup servers and the Veeam Software Appliance allows an attacke...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.3",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.01,
+     "cvss": 9.3,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105479",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-107668",
+     "headline": "A vulnerability allowing a low-privileged local user to write arbitrary files on the Veeam ONE server with the privileges of the Veeam ONE Analytics Service,...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.00",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.3",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.002,
+     "cvss": 9.3,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107668",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-107670",
+     "headline": "A vulnerability allowing a low-privileged local user to execute arbitrary commands with the privileges of the Veeam ONE Data Collection Service account",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.00",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.3",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.002,
+     "cvss": 9.3,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107670",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-108145",
+     "headline": "A vulnerability in Veeam Backup & Replication allows an authenticated user with the Backup Operator role to execute arbitrary commands on the backup server w...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.4",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.006,
+     "cvss": 9.4,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108145",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-108557",
+     "headline": "A vulnerability in the Mount Service of Veeam Backup & Replication allows an authenticated user with any role, including the Backup Viewer role, to replace t...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.6",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.005,
+     "cvss": 8.6,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108557",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-87904",
+     "headline": "A missing authorization check in the SSH file transfer interface of Veeam Backup & Replication allows an authenticated user with the Backup Operator role to ...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.4",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.007,
+     "cvss": 9.4,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87904",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-93025",
+     "headline": "A vulnerability in Veeam Backup & Replication allows an authenticated user with the Backup Viewer role to enumerate stored credential records and test guesse...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.4",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.007,
+     "cvss": 9.4,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93025",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-93027",
+     "headline": "A vulnerability in Veeam Backup & Replication allows an authenticated user with the Backup Viewer role to cause a stored SSH credential to authenticate to an...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.4",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.007,
+     "cvss": 9.4,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93027",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-107664",
+     "headline": "A vulnerability allowing a low-privileged local user to read arbitrary files accessible to the Veeam ONE Agent Service account, which can be leveraged to esc...",
+     "products": [],
+     "score": 38,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.00",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.5",
+       "points": 8
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.002,
+     "cvss": 8.5,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107664",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-107665",
+     "headline": "A vulnerability allowing a low-privileged local user to delete and replace protected Veeam ONE configuration files, which can be leveraged to execute arbitra...",
+     "products": [],
+     "score": 38,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.00",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.5",
+       "points": 8
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.002,
+     "cvss": 8.5,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107665",
+     "take": "",
+     "action": ""
+    }
+   ],
+   "above": 1
   },
   "msp-fleet": {
    "label": "MSP tooling",
@@ -892,7 +1250,7 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.005,
+     "epss": 0.008,
      "cvss": 8.8,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125688",
      "take": "",
@@ -919,7 +1277,7 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.005,
+     "epss": 0.007,
      "cvss": 8.8,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125689",
      "take": "",
@@ -963,7 +1321,7 @@
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.00",
+       "label": "Exploit likelihood 0.01",
        "points": 0
       },
       {
@@ -973,7 +1331,7 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.005,
+     "epss": 0.006,
      "cvss": 7.5,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111586",
      "take": "",
@@ -1086,6 +1444,29 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82317",
      "take": "",
      "action": ""
+    },
+    {
+     "id": "CVE-2026-128360",
+     "headline": "Incorrect Authorization vulnerability in ash_sql allows a caller in a multitenant application to receive aggregate values computed from another tenant's rows...",
+     "products": [],
+     "score": 32,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 2.1",
+       "points": 2
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 2.1,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128360",
+     "take": "",
+     "action": ""
     }
    ],
    "above": 0
@@ -1115,7 +1496,7 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.007,
+     "epss": 0.009,
      "cvss": 9.8,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125618",
      "take": "",
@@ -1176,8 +1557,8 @@
      "action": ""
     },
     {
-     "id": "CVE-2026-126783",
-     "headline": "Fortra's Globalscape EFT uses a predictable pseudo-random number generator when creating web authentication and session-related tokens",
+     "id": "CVE-2026-144587",
+     "headline": "Graphify 0.9.70 through 0.9.126 contains a file disclosure vulnerability that allows attackers to read local host files by bypassing include-directive stripp...",
      "products": [],
      "score": 37,
      "factors": [
@@ -1186,7 +1567,7 @@
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.01",
+       "label": "Exploit likelihood 0.00",
        "points": 0
       },
       {
@@ -1196,9 +1577,9 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.005,
+     "epss": 0.003,
      "cvss": 6.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126783",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144587",
      "take": "",
      "action": ""
     },
@@ -1237,18 +1618,20 @@
    "blurb": "Confluence, Jenkins, GitLab, and the internal tools nobody patches.",
    "items": [
     {
-     "id": "CVE-2026-104998",
-     "headline": "The Product Input Fields for WooCommerce plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 2.1.0 via the proc...",
-     "products": [],
-     "score": 40,
+     "id": "CVE-2022-3180",
+     "headline": "The WPGateway Plugin for WordPress is vulnerable to privilege escalation in versions up to, and including, 3.5",
+     "products": [
+      "wpgateway"
+     ],
+     "score": 42,
      "factors": [
       {
        "label": "Runs in this environment",
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
+       "label": "Exploit likelihood 0.11",
+       "points": 2
       },
       {
        "label": "Severity 9.8",
@@ -1257,25 +1640,25 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.013,
+     "epss": 0.109,
      "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104998",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-3180",
      "take": "",
      "action": ""
     },
     {
-     "id": "CVE-2026-106125",
-     "headline": "The Sneeit Framework plugin for WordPress is vulnerable to Remote Code Execution in versions up to, and including, 8.7 via the 'callback' parameter of the sn...",
+     "id": "CVE-2025-8489",
+     "headline": "The King Addons for Elementor \u2013 Free Elements, Widgets, Templates, and Features for Elementor plugin for WordPress is vulnerable to privilege escalation in v...",
      "products": [],
-     "score": 40,
+     "score": 42,
      "factors": [
       {
        "label": "Runs in this environment",
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.02",
-       "points": 0
+       "label": "Exploit likelihood 0.10",
+       "points": 2
       },
       {
        "label": "Severity 9.8",
@@ -1284,63 +1667,9 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.021,
+     "epss": 0.101,
      "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106125",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-115867",
-     "headline": "The Database for Contact Form 7, WPforms, Elementor forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 1...",
-     "products": [],
-     "score": 40,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.8",
-       "points": 10
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.009,
-     "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115867",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-124997",
-     "headline": "The WP Remote Users Sync plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in versions up to, and including, 2.3.0",
-     "products": [],
-     "score": 40,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.8",
-       "points": 10
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.011,
-     "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124997",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-8489",
      "take": "",
      "action": ""
     },
@@ -1557,6 +1886,60 @@
      "epss": 0.017,
      "cvss": 9.8,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-113774",
+     "headline": "The Schema & Structured Data for WP & AMP plugin for WordPress is vulnerable to PHP Object Injection in versions up to, and including, 1.68",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.8",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.005,
+     "cvss": 8.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113774",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-119067",
+     "headline": "The Uploadcare File Uploader and Adaptive Delivery plugin for WordPress is vulnerable to Arbitrary File Upload in versions up to, and including, 3.1.0",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.8",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.014,
+     "cvss": 8.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119067",
      "take": "",
      "action": ""
     }
