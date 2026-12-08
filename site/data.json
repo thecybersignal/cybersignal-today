@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-07T23:29:17+00:00",
+ "generated": "2026-12-08T01:37:44+00:00",
  "window_hours": 72,
- "scanned": 2897,
+ "scanned": 2938,
  "cutline": 60,
  "segments": {
   "edge-vpn": {
@@ -234,6 +234,35 @@
      "action": ""
     },
     {
+     "id": "CVE-2026-109480",
+     "headline": "Server-side request forgery in Profile Data Roaming Service (PDRS) allows an authorized attacker to elevate privileges over a network",
+     "products": [
+      "profile data roaming service"
+     ],
+     "score": 40,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.6",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.011,
+     "cvss": 9.6,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109480",
+     "take": "",
+     "action": ""
+    },
+    {
      "id": "CVE-2026-118743",
      "headline": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network",
      "products": [],
@@ -340,33 +369,6 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137287",
      "take": "",
      "action": ""
-    },
-    {
-     "id": "CVE-2026-137288",
-     "headline": "Command injection vulnerabilities exist in the affected components of HPE Networking Central On-Premises (COP)",
-     "products": [],
-     "score": 40,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.9",
-       "points": 10
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.011,
-     "cvss": 9.9,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137288",
-     "take": "",
-     "action": ""
     }
    ],
    "above": 2
@@ -381,6 +383,33 @@
    "label": "Backup & recovery",
    "blurb": "The systems ransomware crews hit before they encrypt anything.",
    "items": [
+    {
+     "id": "CVE-2026-108144",
+     "headline": "A vulnerability in Veeam Backup & Replication allows an unauthenticated remote attacker to obtain Backup Administrator privileges on a Windows-based backup s...",
+     "products": [],
+     "score": 40,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.5",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.005,
+     "cvss": 9.5,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108144",
+     "take": "",
+     "action": ""
+    },
     {
      "id": "CVE-2026-105479",
      "headline": "A vulnerability in the Veeam Updater component of Veeam Backup & Replication on Linux-based backup servers and the Veeam Software Appliance allows an attacke...",
@@ -405,6 +434,33 @@
      "epss": 0.01,
      "cvss": 9.3,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105479",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-107668",
+     "headline": "A vulnerability allowing a low-privileged local user to write arbitrary files on the Veeam ONE server with the privileges of the Veeam ONE Analytics Service,...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.00",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.3",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.002,
+     "cvss": 9.3,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107668",
      "take": "",
      "action": ""
     },
@@ -490,6 +546,60 @@
      "action": ""
     },
     {
+     "id": "CVE-2026-93025",
+     "headline": "A vulnerability in Veeam Backup & Replication allows an authenticated user with the Backup Viewer role to enumerate stored credential records and test guesse...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.4",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.007,
+     "cvss": 9.4,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93025",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-93027",
+     "headline": "A vulnerability in Veeam Backup & Replication allows an authenticated user with the Backup Viewer role to cause a stored SSH credential to authenticate to an...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.4",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.007,
+     "cvss": 9.4,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93027",
+     "take": "",
+     "action": ""
+    },
+    {
      "id": "CVE-2026-107664",
      "headline": "A vulnerability allowing a low-privileged local user to read arbitrary files accessible to the Veeam ONE Agent Service account, which can be leveraged to esc...",
      "products": [],
@@ -513,6 +623,33 @@
      "epss": 0.002,
      "cvss": 8.5,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107664",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-107665",
+     "headline": "A vulnerability allowing a low-privileged local user to delete and replace protected Veeam ONE configuration files, which can be leveraged to execute arbitra...",
+     "products": [],
+     "score": 38,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.00",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.5",
+       "points": 8
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.002,
+     "cvss": 8.5,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107665",
      "take": "",
      "action": ""
     },
@@ -567,141 +704,6 @@
      "epss": 0.001,
      "cvss": 8.5,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107667",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-87903",
-     "headline": "A vulnerability in Veeam Backup & Replication allows an authenticated user with the Restore Operator role to execute arbitrary scripts as SYSTEM on the backu...",
-     "products": [],
-     "score": 38,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 7.5",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.008,
-     "cvss": 7.5,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87903",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-87905",
-     "headline": "A vulnerability in Veeam Backup & Replication allows an authenticated user with the Backup Viewer role to coerce the backup service to authenticate to an att...",
-     "products": [],
-     "score": 38,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.00",
-       "points": 0
-      },
-      {
-       "label": "Severity 8.5",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.005,
-     "cvss": 8.5,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87905",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-93023",
-     "headline": "A vulnerability in Veeam Backup & Replication allows an authenticated user with the Backup Operator role to make the backup server authenticate to an attacke...",
-     "products": [],
-     "score": 38,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 8.2",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.006,
-     "cvss": 8.2,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93023",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-93022",
-     "headline": "A vulnerability in Veeam Backup & Replication allows an authenticated low-privileged user, such as a user with the Backup Viewer role, to make the backup ser...",
-     "products": [],
-     "score": 37,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 7.1",
-       "points": 7
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.006,
-     "cvss": 7.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93022",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-93028",
-     "headline": "A vulnerability in Veeam Backup Enterprise Manager allows an authenticated low-privileged Enterprise Manager user to download files restored by another user ...",
-     "products": [],
-     "score": 37,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 7.1",
-       "points": 7
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.006,
-     "cvss": 7.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93028",
      "take": "",
      "action": ""
     }
