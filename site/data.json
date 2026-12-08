@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-08T21:39:55+00:00",
+ "generated": "2026-12-08T23:20:46+00:00",
  "window_hours": 72,
- "scanned": 5627,
+ "scanned": 5834,
  "cutline": 60,
  "segments": {
   "edge-vpn": {
@@ -937,6 +937,33 @@
      "action": ""
     },
     {
+     "id": "CVE-2026-108557",
+     "headline": "A vulnerability in the Mount Service of Veeam Backup & Replication allows an authenticated user with any role, including the Backup Viewer role, to replace t...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.6",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.005,
+     "cvss": 8.6,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108557",
+     "take": "",
+     "action": ""
+    },
+    {
      "id": "CVE-2026-87904",
      "headline": "A missing authorization check in the SSH file transfer interface of Veeam Backup & Replication allows an authenticated user with the Backup Operator role to ...",
      "products": [],
@@ -1095,33 +1122,6 @@
      "epss": 0.002,
      "cvss": 8.5,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107666",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-107667",
-     "headline": "A vulnerability allowing a low-privileged local user to execute arbitrary code with the privileges of the Veeam ONE Analytics Service account by supplying a ...",
-     "products": [],
-     "score": 38,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.00",
-       "points": 0
-      },
-      {
-       "label": "Severity 8.5",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.001,
-     "cvss": 8.5,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107667",
      "take": "",
      "action": ""
     }
@@ -1406,6 +1406,98 @@
    "blurb": "The category with the worst mass-extortion track record in the business.",
    "items": [
     {
+     "id": "CVE-2026-123452",
+     "headline": "A local privilege escalation vulnerability exists in the Fortra DCS for Windows installer",
+     "products": [],
+     "score": 38,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 7.8",
+       "points": 8
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 7.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123452",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-123454",
+     "headline": "Fortra DCS for Windows uses default Windows credentials when polling administrator-configured ConfigFileURI locations for configuration updates",
+     "products": [],
+     "score": 38,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 7.5",
+       "points": 8
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 7.5,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123454",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-123456",
+     "headline": "Fortra DCS for Windows contains an insecure password-delivery mechanism in password-protected attachment workflows",
+     "products": [],
+     "score": 38,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 7.5",
+       "points": 8
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 7.5,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123456",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-123451",
+     "headline": "Fortra DCS for Windows allows a local user to influence AutoDiscovery endpoint configuration and cause a LocalSystem service to authenticate to an attacker-c...",
+     "products": [],
+     "score": 37,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 7.3",
+       "points": 7
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 7.3,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123451",
+     "take": "",
+     "action": ""
+    },
+    {
      "id": "CVE-2026-115568",
      "headline": "Sparkle is a software update framework for macOS",
      "products": [],
@@ -1425,6 +1517,52 @@
      "epss": 0.0,
      "cvss": 6.3,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115568",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-123445",
+     "headline": "An HTML injection vulnerability exists in Fortra DCS for Windows",
+     "products": [],
+     "score": 36,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 6.1",
+       "points": 6
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 6.1,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123445",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-123453",
+     "headline": "Fortra DCS for Windows contains insecure handling of Microsoft Graph application credentials",
+     "products": [],
+     "score": 36,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 6.1",
+       "points": 6
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 6.1,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123453",
      "take": "",
      "action": ""
     }
