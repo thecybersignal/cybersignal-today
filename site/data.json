@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-08T23:20:46+00:00",
+ "generated": "2026-12-10T00:29:34+00:00",
  "window_hours": 72,
- "scanned": 5834,
+ "scanned": 7081,
  "cutline": 60,
  "segments": {
   "edge-vpn": {
@@ -185,11 +185,15 @@
      "id": "CVE-2026-126124",
      "headline": "Deserialization of untrusted data in Ivanti IT Service Management before version 2026.3.1.3, and Ivanti IT Service Management (On-Prem) before version 2025.3...",
      "products": [],
-     "score": 40,
+     "score": 41,
      "factors": [
       {
        "label": "Runs in this environment",
        "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.03",
+       "points": 1
       },
       {
        "label": "Severity 10.0",
@@ -198,9 +202,36 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.0,
+     "epss": 0.03,
      "cvss": 10.0,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126124",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-141275",
+     "headline": "Missing authentication in Ivanti Virtual Traffic Manager before version 22.9R7 allows a remote unauthenticated attacker to bypass administrator authenticatio...",
+     "products": [],
+     "score": 41,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.05",
+       "points": 1
+      },
+      {
+       "label": "Severity 9.8",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.051,
+     "cvss": 9.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141275",
      "take": "",
      "action": ""
     },
@@ -252,7 +283,7 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.006,
+     "epss": 0.007,
      "cvss": 9.8,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126259",
      "take": "",
@@ -269,21 +300,25 @@
        "points": 30
       },
       {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
        "label": "Severity 9.8",
        "points": 10
       }
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.0,
+     "epss": 0.009,
      "cvss": 9.8,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126260",
      "take": "",
      "action": ""
     },
     {
-     "id": "CVE-2026-141275",
-     "headline": "Missing authentication in Ivanti Virtual Traffic Manager before version 22.9R7 allows a remote unauthenticated attacker to bypass administrator authenticatio...",
+     "id": "CVE-2026-142383",
+     "headline": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 thro...",
      "products": [],
      "score": 40,
      "factors": [
@@ -300,59 +335,30 @@
      "ransomware": false,
      "epss": 0.0,
      "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141275",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
      "take": "",
      "action": ""
     },
     {
-     "id": "CVE-2025-53844",
-     "headline": "A out-of-bounds write vulnerability in Fortinet FortiOS 7.6.0 through 7.6.3, FortiOS 7.4.0 through 7.4.8, FortiOS 7.2.0 through 7.2.11 allows attacker to exe...",
-     "products": [
-      "fortios"
-     ],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 8.8",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.006,
-     "cvss": 8.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-53844",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-126125",
-     "headline": "SQL injection in Ivanti IT Service Management before version 2026.3.1.3, and Ivanti IT Service Management (On-Prem) before version 2025.3 Nov 2026 Security P...",
+     "id": "CVE-2026-147577",
+     "headline": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAn...",
      "products": [],
-     "score": 39,
+     "score": 40,
      "factors": [
       {
        "label": "Runs in this environment",
        "points": 30
       },
       {
-       "label": "Severity 8.8",
-       "points": 9
+       "label": "Severity 9.8",
+       "points": 10
       }
      ],
      "kev": false,
      "ransomware": false,
      "epss": 0.0,
-     "cvss": 8.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126125",
+     "cvss": 9.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
      "take": "",
      "action": ""
     }
@@ -363,6 +369,150 @@
    "label": "Microsoft-first shop",
    "blurb": "Windows Server, Exchange, Entra, and the Microsoft 365 estate.",
    "items": [
+    {
+     "id": "CVE-2026-111497",
+     "headline": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthe...",
+     "products": [
+      "arrow",
+      "brotli",
+      "bun",
+      "p7zip-zstd"
+     ],
+     "score": 99,
+     "factors": [
+      {
+       "label": "Listed as actively exploited",
+       "points": 40
+      },
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 1.00",
+       "points": 20
+      },
+      {
+       "label": "Severity 9.2",
+       "points": 9
+      }
+     ],
+     "kev": true,
+     "ransomware": false,
+     "epss": 1.0,
+     "cvss": 9.2,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497",
+     "take": "",
+     "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+    },
+    {
+     "id": "CVE-2017-8540",
+     "headline": "The Microsoft Malware Protection Engine running on Microsoft Forefront and Microsoft Defender on Microsoft Windows Server 2008 SP2 and R2 SP1, Windows 7 SP1,...",
+     "products": [
+      "endpoint protection",
+      "exchange server",
+      "forefront endpoint protection",
+      "forefront security"
+     ],
+     "score": 92,
+     "factors": [
+      {
+       "label": "Listed as actively exploited",
+       "points": 40
+      },
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.72",
+       "points": 14
+      },
+      {
+       "label": "Severity 7.8",
+       "points": 8
+      }
+     ],
+     "kev": true,
+     "ransomware": false,
+     "epss": 0.719,
+     "cvss": 7.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-8540",
+     "take": "",
+     "action": "Apply updates per vendor instructions."
+    },
+    {
+     "id": "CVE-2021-1647",
+     "headline": "Microsoft Defender Remote Code Execution Vulnerability",
+     "products": [
+      "security essentials",
+      "system center endpoint protection",
+      "windows 10 1507",
+      "windows 10 1607"
+     ],
+     "score": 86,
+     "factors": [
+      {
+       "label": "Listed as actively exploited",
+       "points": 40
+      },
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.40",
+       "points": 8
+      },
+      {
+       "label": "Severity 7.8",
+       "points": 8
+      }
+     ],
+     "kev": true,
+     "ransomware": false,
+     "epss": 0.397,
+     "cvss": 7.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-1647",
+     "take": "",
+     "action": "Apply updates per vendor instructions."
+    },
+    {
+     "id": "CVE-2026-142748",
+     "headline": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network",
+     "products": [
+      ".net framework",
+      "windows 10 1607",
+      "windows 10 1809",
+      "windows 10 21h2"
+     ],
+     "score": 82,
+     "factors": [
+      {
+       "label": "Listed as actively exploited",
+       "points": 40
+      },
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.09",
+       "points": 2
+      },
+      {
+       "label": "Severity 9.8",
+       "points": 10
+      }
+     ],
+     "kev": true,
+     "ransomware": false,
+     "epss": 0.092,
+     "cvss": 9.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+     "take": "",
+     "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+    },
     {
      "id": "CVE-2026-145693",
      "headline": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform ...",
@@ -398,6 +548,134 @@
      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
     },
     {
+     "id": "CVE-2017-0290",
+     "headline": "The Microsoft Malware Protection Engine running on Microsoft Forefront and Microsoft Defender on Microsoft Windows Server 2008 SP2 and R2 SP1, Windows 7 SP1,...",
+     "products": [
+      "forefront security",
+      "malware protection engine",
+      "windows 10",
+      "windows 7"
+     ],
+     "score": 54,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.81",
+       "points": 16
+      },
+      {
+       "label": "Severity 7.8",
+       "points": 8
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.814,
+     "cvss": 7.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-0290",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2018-0986",
+     "headline": "A remote code execution vulnerability exists when the Microsoft Malware Protection Engine does not properly scan a specially crafted file, leading to memory ...",
+     "products": [
+      "exchange server",
+      "forefront endpoint protection 2010",
+      "intune endpoint protection",
+      "security essentials"
+     ],
+     "score": 52,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.63",
+       "points": 13
+      },
+      {
+       "label": "Severity 8.8",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.633,
+     "cvss": 8.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-0986",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2017-8538",
+     "headline": "The Microsoft Malware Protection Engine running on Microsoft Forefront and Microsoft Defender on Microsoft Windows Server 2008 SP2 and R2 SP1, Windows 7 SP1,...",
+     "products": [
+      "exchange server",
+      "forefront security",
+      "malware protection engine",
+      "windows 10"
+     ],
+     "score": 48,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.50",
+       "points": 10
+      },
+      {
+       "label": "Severity 7.8",
+       "points": 8
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.5,
+     "cvss": 7.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-8538",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2017-8541",
+     "headline": "The Microsoft Malware Protection Engine running on Microsoft Forefront and Microsoft Defender on Microsoft Windows Server 2008 SP2 and R2 SP1, Windows 7 SP1,...",
+     "products": [
+      "exchange server",
+      "forefront security",
+      "malware protection engine",
+      "windows 10"
+     ],
+     "score": 48,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.48",
+       "points": 10
+      },
+      {
+       "label": "Severity 7.8",
+       "points": 8
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.481,
+     "cvss": 7.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-8541",
+     "take": "",
+     "action": ""
+    },
+    {
      "id": "CVE-2018-25032",
      "headline": "zlib before 1.2.12 allows memory corruption when deflating (i.e., when compressing) if the input has many distant matches",
      "products": [
@@ -430,47 +708,47 @@
      "action": ""
     },
     {
-     "id": "CVE-2018-8256",
-     "headline": "A remote code execution vulnerability exists when PowerShell improperly handles specially crafted files, aka \"Microsoft PowerShell Remote Code Execution Vuln...",
+     "id": "CVE-2017-8558",
+     "headline": "The Microsoft Malware Protection Engine running on Microsoft Forefront and Microsoft Defender on 32-bit versions of Microsoft Windows Server 2008 SP2 and R2 ...",
      "products": [
-      "microsoft.powershell.archive",
-      "powershell",
-      "windows 10",
-      "windows 7"
+      "endpoint protection",
+      "forefront endpoint protection",
+      "security essentials",
+      "windows 10"
      ],
-     "score": 44,
+     "score": 47,
      "factors": [
       {
        "label": "Runs in this environment",
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.23",
-       "points": 5
+       "label": "Exploit likelihood 0.44",
+       "points": 9
       },
       {
-       "label": "Severity 8.8",
-       "points": 9
+       "label": "Severity 7.8",
+       "points": 8
       }
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.226,
-     "cvss": 8.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-8256",
+     "epss": 0.436,
+     "cvss": 7.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-8558",
      "take": "",
      "action": ""
     },
     {
-     "id": "CVE-2021-26701",
-     "headline": ".NET Core Remote Code Execution Vulnerability",
+     "id": "CVE-2006-5270",
+     "headline": "Integer overflow in the Microsoft Malware Protection Engine (mpengine.dll), as used by Windows Live OneCare, Antigen, Defender, and Forefront Security, allow...",
      "products": [
-      ".net",
-      ".net core",
-      "fedora",
-      "powershell"
+      "antigen",
+      "forefront security",
+      "malware protection engine",
+      "windows defender engine"
      ],
-     "score": 44,
+     "score": 45,
      "factors": [
       {
        "label": "Runs in this environment",
@@ -481,244 +759,54 @@
        "points": 6
       },
       {
-       "label": "Severity 8.1",
-       "points": 8
+       "label": "Severity 9.3",
+       "points": 9
       }
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.301,
-     "cvss": 8.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-26701",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2018-8292",
-     "headline": "An information disclosure vulnerability exists in .NET Core when authentication information is inadvertently exposed in a redirect, aka \".NET Core Informatio...",
-     "products": [
-      "asp.net core",
-      "powershell"
-     ],
-     "score": 41,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.15",
-       "points": 3
-      },
-      {
-       "label": "Severity 7.5",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.148,
-     "cvss": 7.5,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-8292",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2018-0764",
-     "headline": "Microsoft .NET Framework 1.1, 2.0, 3.0, 3.5, 3.5.1, 4, 4.5, 4.5.1, 4.5.2, 4.6, 4.6.1, 4.6.2 and 5.7 and .NET Core 1.0",
-     "products": [
-      ".net core",
-      ".net framework",
-      "powershell",
-      "windows 10"
-     ],
-     "score": 40,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.09",
-       "points": 2
-      },
-      {
-       "label": "Severity 7.5",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.089,
-     "cvss": 7.5,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-0764",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2018-0875",
-     "headline": ".NET Core 1.0, .NET Core 1.1, NET Core 2.0 and PowerShell Core 6.0.0 allow a denial of Service vulnerability due to how specially crafted requests are handle...",
-     "products": [
-      "asp.net core",
-      "powershell"
-     ],
-     "score": 40,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.09",
-       "points": 2
-      },
-      {
-       "label": "Severity 7.5",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.092,
-     "cvss": 7.5,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-0875",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-109480",
-     "headline": "Server-side request forgery in Profile Data Roaming Service (PDRS) allows an authorized attacker to elevate privileges over a network",
-     "products": [
-      "profile data roaming service"
-     ],
-     "score": 40,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.6",
-       "points": 10
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.011,
-     "cvss": 9.6,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109480",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-118158",
-     "headline": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network",
-     "products": [],
-     "score": 40,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Severity 9.8",
-       "points": 10
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.0,
-     "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118158",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-119990",
-     "headline": "Missing authentication for critical function in Azure OpenAI allows an unauthorized attacker to elevate privileges over a network",
-     "products": [
-      "azure openai"
-     ],
-     "score": 40,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.8",
-       "points": 10
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.013,
-     "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119990",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-128173",
-     "headline": "Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network",
-     "products": [],
-     "score": 40,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Severity 9.8",
-       "points": 10
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.0,
-     "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128173",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-130095",
-     "headline": "Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network",
-     "products": [],
-     "score": 40,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Severity 9.8",
-       "points": 10
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.0,
-     "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130095",
+     "epss": 0.305,
+     "cvss": 9.3,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2006-5270",
      "take": "",
      "action": ""
     }
    ],
-   "above": 1
+   "above": 5
   },
   "virtualization": {
    "label": "Virtualization & hypervisor",
    "blurb": "VMware, Proxmox, and the layer everything else runs on.",
    "items": [
+    {
+     "id": "CVE-2023-36628",
+     "headline": "A flaw exists in VASA which allows users with access to a vSphere/ESXi VMware admin on a FlashArray to gain root access through privilege escalation",
+     "products": [
+      "purity\\/\\/fa"
+     ],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.8",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.006,
+     "cvss": 8.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-36628",
+     "take": "",
+     "action": ""
+    },
     {
      "id": "CVE-2026-136805",
      "headline": "On affected versions of DANZ Monitoring Fabric (DMF) using any vendor integration (vCenter, CloudVision, NSX, or Nutanix), exposed internal API endpoints all...",
@@ -730,13 +818,17 @@
        "points": 30
       },
       {
+       "label": "Exploit likelihood 0.00",
+       "points": 0
+      },
+      {
        "label": "Severity 9.1",
        "points": 9
       }
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.0,
+     "epss": 0.005,
      "cvss": 9.1,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136805",
      "take": "",
@@ -1143,7 +1235,7 @@
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.03",
+       "label": "Exploit likelihood 0.07",
        "points": 1
       },
       {
@@ -1153,9 +1245,32 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.025,
+     "epss": 0.074,
      "cvss": 10.0,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125690",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-83824",
+     "headline": "IXP Manager is a full-stack web application for managing Internet Exchange Points",
+     "products": [],
+     "score": 40,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 9.9",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 9.9,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83824",
      "take": "",
      "action": ""
     },
@@ -1214,6 +1329,144 @@
      "action": ""
     },
     {
+     "id": "CVE-2026-148703",
+     "headline": "The device filter import function in N-able N-central before 2026.4.1 HF5 does not validate filter column names against the set of known filter fields before...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 8.7",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 8.7,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148703",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-148704",
+     "headline": "System scripts in N-able N-central before 2026.4.1 HF5 that run as root use the stored UI Port setting without validating that it is a port number",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 8.6",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 8.6,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148704",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-148705",
+     "headline": "Multiple web interface functions in N-able N-central before 2026.4.1 HF5, including the page title, branding custom text and report category handling, evalua...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 8.7",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 8.7,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148705",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-148706",
+     "headline": "N-able N-central before 2026.4.1 HF5 loads a Java class named by the stored value type of a profile setting, and request parameter binding allows a user to c...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 8.7",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 8.7,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148706",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-148707",
+     "headline": "The custom branding function in N-able N-central before 2026.4.1 HF5 passes user-supplied values to the LESS stylesheet compiler without validation",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 8.6",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 8.6,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148707",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-148708",
+     "headline": "N-able N-central before 2026.4.1 HF5 does not check permissions on the outbound mail relay (SMTP authentication) and disk diagnostics administration pages, o...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 8.6",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 8.6,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148708",
+     "take": "",
+     "action": ""
+    },
+    {
      "id": "CVE-2026-102355",
      "headline": "dcap-qvl implements the quote verification logic for DCAP (Data Center Attestation Primitives)",
      "products": [],
@@ -1266,137 +1519,6 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111586",
      "take": "",
      "action": ""
-    },
-    {
-     "id": "CVE-2026-125686",
-     "headline": "Improper validation of user-supplied pointers and uninitialized output data in the TeamViewer Audio kernel driver (TV_Audio.sys) in TeamViewer Full Client an...",
-     "products": [],
-     "score": 38,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.00",
-       "points": 0
-      },
-      {
-       "label": "Severity 7.8",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.002,
-     "cvss": 7.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125686",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-146441",
-     "headline": "A Server-Side Request Forgery (SSRF) vulnerability exists in Lookyloo's web interface in the web_lookyloo_push_view route handler (website/web/__init__.py), ...",
-     "products": [],
-     "score": 38,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.00",
-       "points": 0
-      },
-      {
-       "label": "Severity 8.3",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.004,
-     "cvss": 8.3,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146441",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-92373",
-     "headline": "Improper access control in the local inter-process communication (IPC) interface of TeamViewer Remote Management Backup Add-on for Windows prior to version 2...",
-     "products": [],
-     "score": 38,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.00",
-       "points": 0
-      },
-      {
-       "label": "Severity 7.5",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.002,
-     "cvss": 7.5,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92373",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-125687",
-     "headline": "Improper access control in the local inter-process communication (IPC) interface of the TeamViewer Service (TeamViewer_Service.exe) in TeamViewer Full Client...",
-     "products": [],
-     "score": 37,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.00",
-       "points": 0
-      },
-      {
-       "label": "Severity 7.0",
-       "points": 7
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.002,
-     "cvss": 7.0,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125687",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-127237",
-     "headline": "SolarWinds Access Rights Manager was reported to be affected by a privilege escalation vulnerability that may allow an authenticated user to access features ...",
-     "products": [],
-     "score": 37,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Severity 6.8",
-       "points": 7
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.0,
-     "cvss": 6.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127237",
-     "take": "",
-     "action": ""
     }
    ],
    "above": 0
@@ -1405,6 +1527,33 @@
    "label": "Managed file transfer",
    "blurb": "The category with the worst mass-extortion track record in the business.",
    "items": [
+    {
+     "id": "CVE-2026-123457",
+     "headline": "Fortra DCS for Windows opens Office attachments through COM automation when applying attachment password protection",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.8",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.005,
+     "cvss": 8.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123457",
+     "take": "",
+     "action": ""
+    },
     {
      "id": "CVE-2026-123452",
      "headline": "A local privilege escalation vulnerability exists in the Fortra DCS for Windows installer",
@@ -1416,13 +1565,17 @@
        "points": 30
       },
       {
+       "label": "Exploit likelihood 0.00",
+       "points": 0
+      },
+      {
        "label": "Severity 7.8",
        "points": 8
       }
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.0,
+     "epss": 0.001,
      "cvss": 7.8,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123452",
      "take": "",
@@ -1439,13 +1592,17 @@
        "points": 30
       },
       {
+       "label": "Exploit likelihood 0.00",
+       "points": 0
+      },
+      {
        "label": "Severity 7.5",
        "points": 8
       }
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.0,
+     "epss": 0.003,
      "cvss": 7.5,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123454",
      "take": "",
@@ -1462,13 +1619,17 @@
        "points": 30
       },
       {
+       "label": "Exploit likelihood 0.00",
+       "points": 0
+      },
+      {
        "label": "Severity 7.5",
        "points": 8
       }
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.0,
+     "epss": 0.003,
      "cvss": 7.5,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123456",
      "take": "",
@@ -1485,13 +1646,17 @@
        "points": 30
       },
       {
+       "label": "Exploit likelihood 0.00",
+       "points": 0
+      },
+      {
        "label": "Severity 7.3",
        "points": 7
       }
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.0,
+     "epss": 0.002,
      "cvss": 7.3,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123451",
      "take": "",
@@ -1508,13 +1673,17 @@
        "points": 30
       },
       {
+       "label": "Exploit likelihood 0.00",
+       "points": 0
+      },
+      {
        "label": "Severity 6.3",
        "points": 6
       }
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.0,
+     "epss": 0.002,
      "cvss": 6.3,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115568",
      "take": "",
@@ -1531,13 +1700,17 @@
        "points": 30
       },
       {
+       "label": "Exploit likelihood 0.00",
+       "points": 0
+      },
+      {
        "label": "Severity 6.1",
        "points": 6
       }
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.0,
+     "epss": 0.003,
      "cvss": 6.1,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123445",
      "take": "",
@@ -1554,13 +1727,17 @@
        "points": 30
       },
       {
+       "label": "Exploit likelihood 0.00",
+       "points": 0
+      },
+      {
        "label": "Severity 6.1",
        "points": 6
       }
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.0,
+     "epss": 0.001,
      "cvss": 6.1,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123453",
      "take": "",
@@ -1574,8 +1751,8 @@
    "blurb": "Confluence, Jenkins, GitLab, and the internal tools nobody patches.",
    "items": [
     {
-     "id": "CVE-2026-141455",
-     "headline": "The WP Event Aggregator: Import Eventbrite events, Meetup events, social events and any iCal Events into Event Calendar plugin for WordPress is vulnerable to...",
+     "id": "CVE-2026-118044",
+     "headline": "The Black-Desk WordPress plugin before 1.10.14 does not perform capability or nonce checks on a request handler and does not validate the database identifier...",
      "products": [],
      "score": 40,
      "factors": [
@@ -1584,25 +1761,25 @@
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.02",
+       "label": "Exploit likelihood 0.00",
        "points": 0
       },
       {
-       "label": "Severity 9.8",
+       "label": "Severity 10.0",
        "points": 10
       }
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.017,
-     "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455",
+     "epss": 0.002,
+     "cvss": 10.0,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118044",
      "take": "",
      "action": ""
     },
     {
-     "id": "CVE-2026-142640",
-     "headline": "The FireBox \u2013 WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Adm...",
+     "id": "CVE-2026-126674",
+     "headline": "The HelpGent  WordPress plugin before 3.1.6 does not validate the extension of files uploaded through a route available to unauthenticated users, allowing at...",
      "products": [],
      "score": 40,
      "factors": [
@@ -1611,7 +1788,7 @@
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.01",
+       "label": "Exploit likelihood 0.00",
        "points": 0
       },
       {
@@ -1621,15 +1798,15 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.009,
+     "epss": 0.003,
      "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142640",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126674",
      "take": "",
      "action": ""
     },
     {
-     "id": "CVE-2026-142685",
-     "headline": "The Essential Widgets plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.2...",
+     "id": "CVE-2026-128839",
+     "headline": "The Sirat Demo Importer WordPress plugin before 0.0.2 does not have authorisation and CSRF checks in an AJAX action, nor does it restrict where Sirat Demo Im...",
      "products": [],
      "score": 40,
      "factors": [
@@ -1638,8 +1815,31 @@
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.01",
+       "label": "Exploit likelihood 0.00",
        "points": 0
+      },
+      {
+       "label": "Severity 9.9",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.002,
+     "cvss": 9.9,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128839",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-146629",
+     "headline": "The Nav Menu Manager plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 3.2.7.1 This is due to the `Noakes_Menu...",
+     "products": [],
+     "score": 40,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
       },
       {
        "label": "Severity 9.8",
@@ -1648,9 +1848,9 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.009,
+     "epss": 0.0,
      "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142685",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146629",
      "take": "",
      "action": ""
     },
@@ -1682,6 +1882,60 @@
      "action": ""
     },
     {
+     "id": "CVE-2026-119633",
+     "headline": "The BackWPup \u2013 WordPress Backup & Restore Plugin plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 5.7.8 via ...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.02",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.8",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.018,
+     "cvss": 8.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119633",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-120525",
+     "headline": "The Code Snippets plugin for WordPress is vulnerable to Cross-Site Request Forgery in all versions up to, and including, 4.1.0 This is due to missing or inco...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.00",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.8",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.005,
+     "cvss": 8.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120525",
+     "take": "",
+     "action": ""
+    },
+    {
      "id": "CVE-2026-123045",
      "headline": "The Mori Chatbot WordPress plugin before 3.7.4 does not correctly restrict a REST API authentication filter, disabling WordPress's REST nonce protection for ...",
      "products": [],
@@ -1705,6 +1959,60 @@
      "epss": 0.003,
      "cvss": 8.8,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123045",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-124800",
+     "headline": "The Ajax Login Registration WordPress plugin before 1.0.5 does not build password reset links from a trusted site URL, allowing unauthenticated attackers to ...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.00",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.8",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.002,
+     "cvss": 8.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124800",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-127023",
+     "headline": "The Coupon API WordPress plugin before 6.2.18 does not properly verify the API key on a public REST route, nor properly sanitise and escape a parameter befor...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.00",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.3",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.002,
+     "cvss": 9.3,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127023",
      "take": "",
      "action": ""
     },
@@ -1736,8 +2044,8 @@
      "action": ""
     },
     {
-     "id": "CVE-2026-145373",
-     "headline": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira)",
+     "id": "CVE-2026-140996",
+     "headline": "Cross-Site Request Forgery (CSRF) vulnerability in Yoast Yoast SEO wordpress-seo allows Cross Site Request Forgery.This issue affects Yoast SEO: from n/a thr...",
      "products": [],
      "score": 39,
      "factors": [
@@ -1746,154 +2054,15 @@
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 8.7",
+       "label": "Severity 8.8",
        "points": 9
       }
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.007,
-     "cvss": 8.7,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145373",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-77245",
-     "headline": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira)",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 8.7",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.007,
-     "cvss": 8.7,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77245",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-89272",
-     "headline": "The WP-BusinessDirectory  WordPress plugin through 4.0.2 does not perform authorization or nonce checks on one of its request handlers and does not sanitise ...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.00",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.3",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.004,
-     "cvss": 9.3,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89272",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-89273",
-     "headline": "The WP-BusinessDirectory  WordPress plugin through 4.0.2 does not sanitise and escape a parameter before using it in a SQL query, allowing unauthenticated at...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 8.6",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.006,
-     "cvss": 8.6,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89273",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-92988",
-     "headline": "The SendPress Newsletters WordPress plugin through 1.26.1.20 does not sanitise a value taken from an unauthenticated request before using it in a SQL query, ...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 8.6",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.006,
-     "cvss": 8.6,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92988",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-109872",
-     "headline": "The ThemeREX Addons plugin for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 2.48.0 via the 'chat' parameter",
-     "products": [],
-     "score": 38,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 7.5",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.013,
-     "cvss": 7.5,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109872",
+     "epss": 0.0,
+     "cvss": 8.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140996",
      "take": "",
      "action": ""
     }
