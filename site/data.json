@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-15T07:13:38+00:00",
+ "generated": "2026-12-15T09:49:35+00:00",
  "window_hours": 72,
- "scanned": 2417,
+ "scanned": 2433,
  "cutline": 60,
  "segments": {
   "edge-vpn": {
@@ -819,6 +819,29 @@
      "action": ""
     },
     {
+     "id": "CVE-2026-120523",
+     "headline": "The UserPro - Community and User Profile WordPress Plugin plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 5....",
+     "products": [],
+     "score": 40,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 9.8",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 9.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120523",
+     "take": "",
+     "action": ""
+    },
+    {
      "id": "CVE-2026-144346",
      "headline": "The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via dese...",
      "products": [],
@@ -1011,6 +1034,29 @@
      "action": ""
     },
     {
+     "id": "CVE-2025-12179",
+     "headline": "The Roneous - Creative Multi-Purpose WordPress Theme theme for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 2.1.5 vi...",
+     "products": [],
+     "score": 38,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Severity 8.1",
+       "points": 8
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.0,
+     "cvss": 8.1,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-12179",
+     "take": "",
+     "action": ""
+    },
+    {
      "id": "CVE-2026-100165",
      "headline": "The WPCargo Track & Trace plugin for WordPress is vulnerable to Insecure Direct Object Reference in all versions up to, and including, 8.0.5 via the 'shipmen...",
      "products": [],
@@ -1034,60 +1080,6 @@
      "epss": 0.006,
      "cvss": 7.5,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100165",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-121654",
-     "headline": "The Complianz | GDPR/CCPA Cookie Consent plugin for WordPress is vulnerable to unauthenticated Arbitrary File Read in versions up to, and including, 7.5.8 Th...",
-     "products": [],
-     "score": 38,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 8.1",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.009,
-     "cvss": 8.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121654",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-125057",
-     "headline": "The Material Dashboard plugin for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 1.4.13 via the '_avatar' parameter par...",
-     "products": [],
-     "score": 38,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.02",
-       "points": 0
-      },
-      {
-       "label": "Severity 7.5",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.017,
-     "cvss": 7.5,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125057",
      "take": "",
      "action": ""
     }
