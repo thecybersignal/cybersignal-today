@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-18T16:00:53+00:00",
+ "generated": "2026-12-18T17:31:50+00:00",
  "window_hours": 72,
- "scanned": 6090,
+ "scanned": 6062,
  "cutline": 60,
  "segments": {
   "edge-vpn": {
@@ -1274,29 +1274,56 @@
    "blurb": "RMM and remote-support platforms with reach into every client.",
    "items": [
     {
-     "id": "CVE-2026-125690",
-     "headline": "Multiple\nsecurity weaknesses in affected TeamViewer Clients, including improper\nauthentication validation and memory corruption vulnerabilities, could be\nexp...",
+     "id": "CVE-2026-127238",
+     "headline": "SolarWinds Web Help Desk was found to be affected by a broken access control vulnerability that may allow an authenticated user to escalate privileges to tha...",
      "products": [],
-     "score": 42,
+     "score": 40,
      "factors": [
       {
        "label": "Runs in this environment",
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.08",
-       "points": 2
+       "label": "Exploit likelihood 0.01",
+       "points": 0
       },
       {
-       "label": "Severity 10.0",
+       "label": "Severity 9.8",
        "points": 10
       }
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.084,
-     "cvss": 10.0,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125690",
+     "epss": 0.014,
+     "cvss": 9.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127238",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-144879",
+     "headline": "A critical Remote Code Execution (RCE) vulnerability was identified in the server-side template rendering mechanism used by the gadget handler",
+     "products": [],
+     "score": 40,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.6",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.012,
+     "cvss": 9.6,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144879",
      "take": "",
      "action": ""
     },
@@ -1351,6 +1378,33 @@
      "epss": 0.007,
      "cvss": 7.5,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146956",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-127237",
+     "headline": "SolarWinds Access Rights Manager was reported to be affected by a privilege escalation vulnerability that may allow an authenticated user to access features ...",
+     "products": [],
+     "score": 37,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 6.8",
+       "points": 7
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.006,
+     "cvss": 6.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127237",
      "take": "",
      "action": ""
     },
