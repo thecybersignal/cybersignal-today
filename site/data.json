@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-22T17:20:27+00:00",
+ "generated": "2026-12-22T18:58:27+00:00",
  "window_hours": 72,
- "scanned": 3799,
+ "scanned": 3913,
  "cutline": 60,
  "segments": {
   "edge-vpn": {
@@ -40,6 +40,38 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
      "take": "",
      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+    },
+    {
+     "id": "CVE-2024-6387",
+     "headline": "A security regression (CVE-2006-5051) was discovered in OpenSSH's server (sshd)",
+     "products": [
+      "almalinux",
+      "amazon linux",
+      "eos",
+      "macos"
+     ],
+     "score": 58,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 1.00",
+       "points": 20
+      },
+      {
+       "label": "Severity 8.1",
+       "points": 8
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.995,
+     "cvss": 8.1,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-6387",
+     "take": "",
+     "action": ""
     },
     {
      "id": "CVE-2024-37397",
@@ -478,6 +510,36 @@
      "action": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable."
     },
     {
+     "id": "CVE-2026-45493",
+     "headline": "Deserialization of untrusted data in Microsoft Identity Manager (MIM) allows an authorized attacker to execute code over a network",
+     "products": [
+      "identity manager",
+      "windows server 2022"
+     ],
+     "score": 41,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.03",
+       "points": 1
+      },
+      {
+       "label": "Severity 9.9",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.028,
+     "cvss": 9.9,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45493",
+     "take": "",
+     "action": ""
+    },
+    {
      "id": "CVE-2022-1884",
      "headline": "A remote command execution vulnerability exists in gogs/gogs versions <=0.12.7 when deployed on a Windows server",
      "products": [
@@ -650,35 +712,6 @@
      "epss": 0.006,
      "cvss": 10.0,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137286",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-137287",
-     "headline": "A privilege escalation vulnerability exists in the API layer of HPE Networking Central On-Premises (COP)",
-     "products": [
-      "central"
-     ],
-     "score": 40,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.9",
-       "points": 10
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.007,
-     "cvss": 9.9,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137287",
      "take": "",
      "action": ""
     }
@@ -1003,6 +1036,180 @@
    "blurb": "RMM and remote-support platforms with reach into every client.",
    "items": [
     {
+     "id": "CVE-2026-148703",
+     "headline": "The device filter import function in N-able N-central before 2026.4.1 HF5 does not validate filter column names against the set of known filter fields before...",
+     "products": [
+      "n-central"
+     ],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.7",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.007,
+     "cvss": 8.7,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148703",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-148704",
+     "headline": "System scripts in N-able N-central before 2026.4.1 HF5 that run as root use the stored UI Port setting without validating that it is a port number",
+     "products": [
+      "n-central"
+     ],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.6",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.008,
+     "cvss": 8.6,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148704",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-148705",
+     "headline": "Multiple web interface functions in N-able N-central before 2026.4.1 HF5, including the page title, branding custom text and report category handling, evalua...",
+     "products": [
+      "n-central"
+     ],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.7",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.009,
+     "cvss": 8.7,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148705",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-148706",
+     "headline": "N-able N-central before 2026.4.1 HF5 loads a Java class named by the stored value type of a profile setting, and request parameter binding allows a user to c...",
+     "products": [
+      "n-central"
+     ],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.7",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.01,
+     "cvss": 8.7,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148706",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-148707",
+     "headline": "The custom branding function in N-able N-central before 2026.4.1 HF5 passes user-supplied values to the LESS stylesheet compiler without validation",
+     "products": [
+      "n-central"
+     ],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.6",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.01,
+     "cvss": 8.6,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148707",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-148708",
+     "headline": "N-able N-central before 2026.4.1 HF5 does not check permissions on the outbound mail relay (SMTP authentication) and disk diagnostics administration pages, o...",
+     "products": [
+      "n-central"
+     ],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.6",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.008,
+     "cvss": 8.6,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148708",
+     "take": "",
+     "action": ""
+    },
+    {
      "id": "CVE-2026-129690",
      "headline": "The\nvulnerability enables any attacker with admin access to dump credentials of all\naccounts stored on the device, which can then be reused for lateral movem...",
      "products": [],
@@ -1157,75 +1364,6 @@
      "epss": 0.002,
      "cvss": 7.0,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146652",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-154958",
-     "headline": "Missing signature verification of the crashpad_handler.exe helper executable in the TeamViewer Full Client and Host for Windows of TeamViewer Remote, Tensor ...",
-     "products": [],
-     "score": 37,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Severity 7.0",
-       "points": 7
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.0,
-     "cvss": 7.0,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154958",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-156399",
-     "headline": "FFmpeg 6.0 through 9.1 contains an out-of-bounds write vulnerability in the bilateral_cuda filter in libavfilter/vf_bilateral_cuda.c and libavfilter/vf_bilat...",
-     "products": [],
-     "score": 36,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Severity 5.8",
-       "points": 6
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.0,
-     "cvss": 5.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156399",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-115862",
-     "headline": "When CONFIG_BT_EATT is enabled, the Bluetooth host picks the queued ATT request a bearer should carry in get_first_req_matching_chan() in subsys/bluetooth/ho...",
-     "products": [],
-     "score": 33,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Severity 3.1",
-       "points": 3
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.0,
-     "cvss": 3.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115862",
      "take": "",
      "action": ""
     }
