@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-28T20:30:10+00:00",
+ "generated": "2026-12-28T22:11:07+00:00",
  "window_hours": 72,
- "scanned": 1872,
+ "scanned": 1939,
  "cutline": 60,
  "segments": {
   "edge-vpn": {
@@ -377,6 +377,35 @@
      "action": ""
     },
     {
+     "id": "CVE-2026-125148",
+     "headline": "Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network",
+     "products": [
+      "purview ediscovery"
+     ],
+     "score": 40,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.02",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.8",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.018,
+     "cvss": 9.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125148",
+     "take": "",
+     "action": ""
+    },
+    {
      "id": "CVE-2026-160662",
      "headline": "Atlantis 0.30.0 before 0.50.0 contains an OS command injection vulnerability in buildCommandString() that allows attackers to execute commands by embedding s...",
      "products": [],
@@ -555,33 +584,6 @@
      "epss": 0.009,
      "cvss": 8.8,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114159",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-116716",
-     "headline": "Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.02",
-       "points": 0
-      },
-      {
-       "label": "Severity 8.6",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.017,
-     "cvss": 8.6,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116716",
      "take": "",
      "action": ""
     }
