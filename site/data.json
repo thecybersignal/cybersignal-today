@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-29T19:45:50+00:00",
+ "generated": "2026-12-30T20:52:15+00:00",
  "window_hours": 72,
- "scanned": 3257,
+ "scanned": 4689,
  "cutline": 60,
  "segments": {
   "edge-vpn": {
@@ -105,6 +105,33 @@
      "epss": 0.002,
      "cvss": 9.8,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-40604",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-149136",
+     "headline": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyze...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.1",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.011,
+     "cvss": 9.1,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149136",
      "take": "",
      "action": ""
     },
@@ -262,7 +289,7 @@
      "products": [
       "exchange server"
      ],
-     "score": 107,
+     "score": 106,
      "factors": [
       {
        "label": "Listed as actively exploited",
@@ -277,8 +304,8 @@
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.73",
-       "points": 15
+       "label": "Exploit likelihood 0.72",
+       "points": 14
       },
       {
        "label": "Severity 7.4",
@@ -287,7 +314,7 @@
      ],
      "kev": true,
      "ransomware": true,
-     "epss": 0.726,
+     "epss": 0.72,
      "cvss": 7.4,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-8581",
      "take": "",
@@ -336,15 +363,15 @@
       "windows server 2016",
       "windows server 2019"
      ],
-     "score": 51,
+     "score": 44,
      "factors": [
       {
        "label": "Runs in this environment",
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.65",
-       "points": 13
+       "label": "Exploit likelihood 0.31",
+       "points": 6
       },
       {
        "label": "Severity 8.1",
@@ -353,41 +380,9 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.648,
+     "epss": 0.311,
      "cvss": 8.1,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-8476",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2018-8544",
-     "headline": "A remote code execution vulnerability exists in the way that the VBScript engine handles objects in memory",
-     "products": [
-      "windows 10",
-      "windows 7",
-      "windows 8.1",
-      "windows rt 8.1"
-     ],
-     "score": 48,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.48",
-       "points": 10
-      },
-      {
-       "label": "Severity 7.5",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.476,
-     "cvss": 7.5,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-8544",
      "take": "",
      "action": ""
     },
@@ -400,15 +395,15 @@
       "windows 7",
       "windows 8.1"
      ],
-     "score": 48,
+     "score": 44,
      "factors": [
       {
        "label": "Runs in this environment",
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.51",
-       "points": 10
+       "label": "Exploit likelihood 0.31",
+       "points": 6
       },
       {
        "label": "Severity 7.5",
@@ -417,9 +412,41 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.51,
+     "epss": 0.314,
      "cvss": 7.5,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-8552",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2018-8544",
+     "headline": "A remote code execution vulnerability exists in the way that the VBScript engine handles objects in memory",
+     "products": [
+      "windows 10",
+      "windows 7",
+      "windows 8.1",
+      "windows rt 8.1"
+     ],
+     "score": 43,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.24",
+       "points": 5
+      },
+      {
+       "label": "Severity 7.5",
+       "points": 8
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.238,
+     "cvss": 7.5,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-8544",
      "take": "",
      "action": ""
     },
@@ -429,15 +456,15 @@
      "products": [
       "team foundation server"
      ],
-     "score": 43,
+     "score": 41,
      "factors": [
       {
        "label": "Runs in this environment",
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.13",
-       "points": 3
+       "label": "Exploit likelihood 0.06",
+       "points": 1
       },
       {
        "label": "Severity 9.8",
@@ -446,30 +473,176 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.135,
+     "epss": 0.063,
      "cvss": 9.8,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-8529",
      "take": "",
      "action": ""
     },
     {
-     "id": "CVE-2018-8582",
-     "headline": "A remote code execution vulnerability exists in the way that Microsoft Outlook parses specially modified rule export files.\nAn attacker who successfully expl...",
+     "id": "CVE-2019-0813",
+     "headline": "An elevation of privilege vulnerability exists when Windows Admin Center improperly impersonates operations in certain situations, aka 'Windows Admin Center ...",
      "products": [
-      "office 365 proplus",
-      "outlook",
-      "outlook rt",
-      "windows server 2019"
+      "windows admin center"
      ],
-     "score": 43,
+     "score": 41,
      "factors": [
       {
        "label": "Runs in this environment",
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.19",
-       "points": 4
+       "label": "Exploit likelihood 0.03",
+       "points": 1
+      },
+      {
+       "label": "Severity 9.8",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.032,
+     "cvss": 9.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-0813",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-132566",
+     "headline": "Out-of-bounds write in Windows Kerberos allows an unauthorized attacker to execute code over a network",
+     "products": [
+      "windows 10 1607",
+      "windows 10 1809",
+      "windows 10 21h2",
+      "windows 10 22h2"
+     ],
+     "score": 41,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.03",
+       "points": 1
+      },
+      {
+       "label": "Severity 9.8",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.03,
+     "cvss": 9.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132566",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-135352",
+     "headline": "Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network",
+     "products": [],
+     "score": 41,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.03",
+       "points": 1
+      },
+      {
+       "label": "Severity 9.8",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.027,
+     "cvss": 9.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135352",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-135353",
+     "headline": "Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute code over a network",
+     "products": [
+      "windows 10 1607",
+      "windows 10 1809",
+      "windows 10 21h2",
+      "windows 10 22h2"
+     ],
+     "score": 41,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.05",
+       "points": 1
+      },
+      {
+       "label": "Severity 9.8",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.055,
+     "cvss": 9.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135353",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-141666",
+     "headline": "Heap-based buffer overflow in Windows Imaging Component allows an unauthorized attacker to execute code over a network",
+     "products": [
+      "365 copilot"
+     ],
+     "score": 41,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.03",
+       "points": 1
+      },
+      {
+       "label": "Severity 9.8",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.027,
+     "cvss": 9.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141666",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-26119",
+     "headline": "Improper authentication in Windows Admin Center allows an authorized attacker to elevate privileges over a network",
+     "products": [
+      "windows admin center"
+     ],
+     "score": 41,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.11",
+       "points": 2
       },
       {
        "label": "Severity 8.8",
@@ -478,165 +651,9 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.186,
+     "epss": 0.112,
      "cvss": 8.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-8582",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2018-8522",
-     "headline": "A remote code execution vulnerability exists in Microsoft Outlook software when it fails to properly handle objects in memory",
-     "products": [
-      "office",
-      "office 365 proplus",
-      "outlook",
-      "outlook rt"
-     ],
-     "score": 42,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.19",
-       "points": 4
-      },
-      {
-       "label": "Severity 7.8",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.191,
-     "cvss": 7.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-8522",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2018-8524",
-     "headline": "A remote code execution vulnerability exists in Microsoft Outlook software when it fails to properly handle objects in memory",
-     "products": [
-      "office",
-      "office 365 proplus",
-      "outlook",
-      "outlook rt"
-     ],
-     "score": 42,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.19",
-       "points": 4
-      },
-      {
-       "label": "Severity 7.8",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.191,
-     "cvss": 7.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-8524",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2018-8539",
-     "headline": "A remote code execution vulnerability exists in Microsoft Word software when it fails to properly handle objects in memory",
-     "products": [
-      "office",
-      "office web apps",
-      "sharepoint server"
-     ],
-     "score": 42,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.19",
-       "points": 4
-      },
-      {
-       "label": "Severity 7.8",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.191,
-     "cvss": 7.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-8539",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2018-8573",
-     "headline": "A remote code execution vulnerability exists in Microsoft Word software when it fails to properly handle objects in memory",
-     "products": [
-      "office",
-      "office 365 proplus",
-      "word"
-     ],
-     "score": 42,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.19",
-       "points": 4
-      },
-      {
-       "label": "Severity 7.8",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.191,
-     "cvss": 7.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-8573",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2018-8574",
-     "headline": "A remote code execution vulnerability exists in Microsoft Excel software when the software fails to properly handle objects in memory",
-     "products": [
-      "office",
-      "office 365 proplus"
-     ],
-     "score": 42,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.19",
-       "points": 4
-      },
-      {
-       "label": "Severity 7.8",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.191,
-     "cvss": 7.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-8574",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-26119",
      "take": "",
      "action": ""
     }
@@ -647,6 +664,42 @@
    "label": "Virtualization & hypervisor",
    "blurb": "VMware, Proxmox, and the layer everything else runs on.",
    "items": [
+    {
+     "id": "CVE-2026-149566",
+     "headline": "VMware vCenter contains an authenticated command-injection vulnerability in the sendmail workflow",
+     "products": [
+      "cloud foundation",
+      "telco cloud infrastructure",
+      "telco cloud platform",
+      "vcenter server"
+     ],
+     "score": 77,
+     "factors": [
+      {
+       "label": "Listed as actively exploited",
+       "points": 40
+      },
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 7.2",
+       "points": 7
+      }
+     ],
+     "kev": true,
+     "ransomware": false,
+     "epss": 0.013,
+     "cvss": 7.2,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+     "take": "",
+     "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+    },
     {
      "id": "CVE-2026-158251",
      "headline": "Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability that allows SDN administrators to execute root commands by ab...",
@@ -702,33 +755,6 @@
      "action": ""
     },
     {
-     "id": "CVE-2026-157312",
-     "headline": "Proxmox VE spiceterm before 3.4.3 contains an integer overflow in init_spiceterm() that allows users with VM.Console permission to overflow the heap by sendi...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.02",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.4",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.017,
-     "cvss": 9.4,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157312",
-     "take": "",
-     "action": ""
-    },
-    {
      "id": "CVE-2026-161720",
      "headline": "In the Linux kernel, the following vulnerability has been resolved:\n\nxen-netfront: unregister the XDP rxq before destroying its page_pool\n\nEach receive queue...",
      "products": [],
@@ -748,12 +774,40 @@
      "action": ""
     }
    ],
-   "above": 0
+   "above": 1
   },
   "backup": {
    "label": "Backup & recovery",
    "blurb": "The systems ransomware crews hit before they encrypt anything.",
-   "items": [],
+   "items": [
+    {
+     "id": "CVE-2026-81405",
+     "headline": "Nmap before 7.992 contains an uncontrolled resource consumption vulnerability in the Comm.ReceivePacket function of the NSE rpc.lua library, which buffers ON...",
+     "products": [],
+     "score": 37,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 7.1",
+       "points": 7
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.007,
+     "cvss": 7.1,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81405",
+     "take": "",
+     "action": ""
+    }
+   ],
    "above": 0
   },
   "msp-fleet": {
@@ -882,6 +936,33 @@
      "action": ""
     },
     {
+     "id": "CVE-2026-157155",
+     "headline": "Deserialization of Untrusted Data vulnerability in KaizenCoders Update URLs & Quick and Easy way to search old links and replace them with new links in WordP...",
+     "products": [],
+     "score": 40,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.8",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.006,
+     "cvss": 9.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157155",
+     "take": "",
+     "action": ""
+    },
+    {
      "id": "CVE-2026-160662",
      "headline": "Atlantis 0.30.0 before 0.50.0 contains an OS command injection vulnerability in buildCommandString() that allows attackers to execute commands by embedding s...",
      "products": [],
@@ -905,6 +986,33 @@
      "epss": 0.04,
      "cvss": 8.6,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160662",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-58480",
+     "headline": "Blocksy Companion Pro plugin for WordPress before 2.1.47 contains an unauthenticated arbitrary file upload vulnerability that allows attackers to upload exec...",
+     "products": [],
+     "score": 40,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.03",
+       "points": 1
+      },
+      {
+       "label": "Severity 9.2",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.031,
+     "cvss": 9.2,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58480",
      "take": "",
      "action": ""
     },
@@ -1094,60 +1202,6 @@
      "epss": 0.005,
      "cvss": 8.9,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159574",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-159580",
-     "headline": "Argo CD from 2.8.0 before 2.10.0 fails to enforce the --allowed-scm-providers allowlist for Bitbucket Cloud and Azure DevOps pull request generators",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.00",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.0",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.005,
-     "cvss": 9.0,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159580",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-160021",
-     "headline": "Taskosaur before 0.1.4 contains an authorization bypass vulnerability in JiraSyncService that allows authenticated users to take over other tenants' tasks by...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 8.7",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.007,
-     "cvss": 8.7,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160021",
      "take": "",
      "action": ""
     }
