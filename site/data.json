@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-31T19:40:25+00:00",
+ "generated": "2027-01-01T17:51:33+00:00",
  "window_hours": 72,
- "scanned": 4038,
+ "scanned": 2948,
  "cutline": 60,
  "segments": {
   "edge-vpn": {
@@ -81,42 +81,6 @@
      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
     },
     {
-     "id": "CVE-2026-152654",
-     "headline": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability",
-     "products": [
-      "sma6210",
-      "sma6210 firmware",
-      "sma7210",
-      "sma7210 firmware"
-     ],
-     "score": 81,
-     "factors": [
-      {
-       "label": "Listed as actively exploited",
-       "points": 40
-      },
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.07",
-       "points": 1
-      },
-      {
-       "label": "Severity 9.8",
-       "points": 10
-      }
-     ],
-     "kev": true,
-     "ransomware": false,
-     "epss": 0.074,
-     "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
-     "take": "",
-     "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-    },
-    {
      "id": "CVE-2024-3596",
      "headline": "RADIUS Protocol under RFC 2865 is susceptible to forgery attacks by a local attacker who can modify any valid Response (Access-Accept, Access-Reject, or Acce...",
      "products": [
@@ -174,38 +138,9 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149136",
      "take": "",
      "action": ""
-    },
-    {
-     "id": "CVE-2024-32844",
-     "headline": "SQL injection in Ivanti Endpoint Manager before 2024 November Security Update or 2022 SU6 November Security Update allows a remote authenticated attacker wit...",
-     "products": [
-      "endpoint manager"
-     ],
-     "score": 37,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.02",
-       "points": 0
-      },
-      {
-       "label": "Severity 7.2",
-       "points": 7
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.017,
-     "cvss": 7.2,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-32844",
-     "take": "",
-     "action": ""
     }
    ],
-   "above": 3
+   "above": 2
   },
   "microsoft-smb": {
    "label": "Microsoft-first shop",
@@ -527,13 +462,10 @@
      "action": ""
     },
     {
-     "id": "CVE-2026-116945",
-     "headline": "Heap-based buffer overflow in SQL Server allows an unauthorized attacker to execute code over a network",
+     "id": "CVE-2026-62873",
+     "headline": "Improper verification of cryptographic signature in Microsoft 365 Admin Center allows an unauthorized attacker to elevate privileges over a network",
      "products": [
-      "sql server 2017",
-      "sql server 2019",
-      "sql server 2022",
-      "sql server 2025"
+      "365 admin center"
      ],
      "score": 40,
      "factors": [
@@ -552,17 +484,18 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.012,
+     "epss": 0.009,
      "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116945",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62873",
      "take": "",
      "action": ""
     },
     {
-     "id": "CVE-2026-125148",
-     "headline": "Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network",
+     "id": "CVE-2026-66302",
+     "headline": "External control of file name or path in Skype for Business allows an unauthorized attacker to execute code over a network",
      "products": [
-      "purview ediscovery"
+      "skype for business server",
+      "skype for business server subscription edition"
      ],
      "score": 40,
      "factors": [
@@ -571,7 +504,7 @@
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.02",
+       "label": "Exploit likelihood 0.01",
        "points": 0
       },
       {
@@ -581,9 +514,9 @@
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.018,
+     "epss": 0.009,
      "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125148",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66302",
      "take": "",
      "action": ""
     }
@@ -603,7 +536,7 @@
       "telco cloud platform",
       "vcenter server"
      ],
-     "score": 77,
+     "score": 78,
      "factors": [
       {
        "label": "Listed as actively exploited",
@@ -614,8 +547,8 @@
        "points": 30
       },
       {
-       "label": "Exploit likelihood 0.02",
-       "points": 0
+       "label": "Exploit likelihood 0.05",
+       "points": 1
       },
       {
        "label": "Severity 7.2",
@@ -624,57 +557,11 @@
      ],
      "kev": true,
      "ransomware": false,
-     "epss": 0.022,
+     "epss": 0.045,
      "cvss": 7.2,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
      "take": "",
      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-    },
-    {
-     "id": "CVE-2026-155828",
-     "headline": "ProxMenux Monitor from 1.2.9 prior to 1.3.1 contains an OS command injection vulnerability in the Borg backup destination settings, which store the SSH key p...",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.02",
-       "points": 0
-      },
-      {
-       "label": "Severity 8.7",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.021,
-     "cvss": 8.7,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155828",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-161720",
-     "headline": "In the Linux kernel, the following vulnerability has been resolved:\n\nxen-netfront: unregister the XDP rxq before destroying its page_pool\n\nEach receive queue...",
-     "products": [],
-     "score": 30,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.0,
-     "cvss": 0.0,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161720",
-     "take": "",
-     "action": ""
     }
    ],
    "above": 1
@@ -811,33 +698,6 @@
      "action": ""
     },
     {
-     "id": "CVE-2026-160325",
-     "headline": "A vulnerability was identified in Easypanel up to 2.32.0",
-     "products": [],
-     "score": 39,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.02",
-       "points": 0
-      },
-      {
-       "label": "Severity 8.6",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.018,
-     "cvss": 8.6,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160325",
-     "take": "",
-     "action": ""
-    },
-    {
      "id": "CVE-2026-160797",
      "headline": "Simple Client Dashboard (WordPress plugin webmaster-user-role) through 2.1.7.30 contains a privilege escalation vulnerability that allows authenticated users...",
      "products": [],
@@ -875,13 +735,17 @@
        "points": 30
       },
       {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
        "label": "Severity 8.6",
        "points": 9
       }
      ],
      "kev": false,
      "ransomware": false,
-     "epss": 0.0,
+     "epss": 0.008,
      "cvss": 8.6,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163475",
      "take": "",
@@ -1046,6 +910,33 @@
      "epss": 0.005,
      "cvss": 9.2,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66047",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-75133",
+     "headline": "Keep Backup Daily plugin for WordPress before 2.1.4 contains a sensitive information exposure vulnerability that allows unauthenticated attackers to trigger ...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.00",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.7",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.003,
+     "cvss": 8.7,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75133",
      "take": "",
      "action": ""
     }
