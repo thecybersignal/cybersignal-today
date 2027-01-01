@@ -1,7 +1,7 @@
 {
- "generated": "2027-01-01T17:51:33+00:00",
+ "generated": "2027-01-01T19:37:32+00:00",
  "window_hours": 72,
- "scanned": 2948,
+ "scanned": 2704,
  "cutline": 60,
  "segments": {
   "edge-vpn": {
@@ -218,279 +218,6 @@
      "action": "Apply updates per vendor instructions."
     },
     {
-     "id": "CVE-2018-8476",
-     "headline": "A remote code execution vulnerability exists in the way that Windows Deployment Services TFTP Server handles objects in memory.\nAn attacker who successfully ...",
-     "products": [
-      "windows server 2008",
-      "windows server 2012",
-      "windows server 2016",
-      "windows server 2019"
-     ],
-     "score": 44,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.31",
-       "points": 6
-      },
-      {
-       "label": "Severity 8.1",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.311,
-     "cvss": 8.1,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-8476",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2018-8552",
-     "headline": "A remote code execution vulnerability exists in the way that the scripting engine handles objects in memory in Internet Explorer",
-     "products": [
-      "internet explorer",
-      "windows 10",
-      "windows 7",
-      "windows 8.1"
-     ],
-     "score": 44,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.31",
-       "points": 6
-      },
-      {
-       "label": "Severity 7.5",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.314,
-     "cvss": 7.5,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-8552",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2018-8544",
-     "headline": "A remote code execution vulnerability exists in the way that the VBScript engine handles objects in memory",
-     "products": [
-      "windows 10",
-      "windows 7",
-      "windows 8.1",
-      "windows rt 8.1"
-     ],
-     "score": 43,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.24",
-       "points": 5
-      },
-      {
-       "label": "Severity 7.5",
-       "points": 8
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.238,
-     "cvss": 7.5,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-8544",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2018-8529",
-     "headline": "A remote code execution vulnerability exists when Team Foundation Server (TFS) does not enable basic authorization on the communication between the TFS and S...",
-     "products": [
-      "team foundation server"
-     ],
-     "score": 41,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.06",
-       "points": 1
-      },
-      {
-       "label": "Severity 9.8",
-       "points": 10
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.063,
-     "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-8529",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2019-0813",
-     "headline": "An elevation of privilege vulnerability exists when Windows Admin Center improperly impersonates operations in certain situations, aka 'Windows Admin Center ...",
-     "products": [
-      "windows admin center"
-     ],
-     "score": 41,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.03",
-       "points": 1
-      },
-      {
-       "label": "Severity 9.8",
-       "points": 10
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.032,
-     "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-0813",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-26119",
-     "headline": "Improper authentication in Windows Admin Center allows an authorized attacker to elevate privileges over a network",
-     "products": [
-      "windows admin center"
-     ],
-     "score": 41,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.11",
-       "points": 2
-      },
-      {
-       "label": "Severity 8.8",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.112,
-     "cvss": 8.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-26119",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2018-8582",
-     "headline": "A remote code execution vulnerability exists in the way that Microsoft Outlook parses specially modified rule export files.\nAn attacker who successfully expl...",
-     "products": [
-      "office 365 proplus",
-      "outlook",
-      "outlook rt",
-      "windows server 2019"
-     ],
-     "score": 40,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.07",
-       "points": 1
-      },
-      {
-       "label": "Severity 8.8",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.075,
-     "cvss": 8.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-8582",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2018-8609",
-     "headline": "A remote code execution vulnerability exists in Microsoft Dynamics 365 (on-premises) when the server fails to properly sanitize web requests to an affected D...",
-     "products": [
-      "dynamics 365"
-     ],
-     "score": 40,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.05",
-       "points": 1
-      },
-      {
-       "label": "Severity 8.8",
-       "points": 9
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.046,
-     "cvss": 8.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-8609",
-     "take": "",
-     "action": ""
-    },
-    {
-     "id": "CVE-2026-62873",
-     "headline": "Improper verification of cryptographic signature in Microsoft 365 Admin Center allows an unauthorized attacker to elevate privileges over a network",
-     "products": [
-      "365 admin center"
-     ],
-     "score": 40,
-     "factors": [
-      {
-       "label": "Runs in this environment",
-       "points": 30
-      },
-      {
-       "label": "Exploit likelihood 0.01",
-       "points": 0
-      },
-      {
-       "label": "Severity 9.8",
-       "points": 10
-      }
-     ],
-     "kev": false,
-     "ransomware": false,
-     "epss": 0.009,
-     "cvss": 9.8,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62873",
-     "take": "",
-     "action": ""
-    },
-    {
      "id": "CVE-2026-66302",
      "headline": "External control of file name or path in Skype for Business allows an unauthorized attacker to execute code over a network",
      "products": [
@@ -517,6 +244,268 @@
      "epss": 0.009,
      "cvss": 9.8,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66302",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-78509",
+     "headline": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network",
+     "products": [
+      "365 apps",
+      "microsoft 365",
+      "office 2019",
+      "office 2021"
+     ],
+     "score": 40,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.8",
+       "points": 10
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.013,
+     "cvss": 9.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78509",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2022-50993",
+     "headline": "Weaver (Fanwei) E-office versions prior to 10.0_20221201 contain an unauthenticated arbitrary file upload vulnerability in the OfficeServer.php endpoint that...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.3",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.009,
+     "cvss": 9.3,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-50993",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-114169",
+     "headline": "Heap-based buffer overflow in Windows Raw Image Extension allows an unauthorized attacker to execute code over a network",
+     "products": [
+      "raw image extension",
+      "windows 10 1809",
+      "windows 10 21h2",
+      "windows 10 22h2"
+     ],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.8",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.01,
+     "cvss": 8.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114169",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-118742",
+     "headline": "Incorrect permission assignment for critical resource in Azure Front Door (AFD) allows an unauthorized attacker to elevate privileges over a network",
+     "products": [
+      "azure front door"
+     ],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.6",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.007,
+     "cvss": 8.6,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118742",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-134096",
+     "headline": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network",
+     "products": [
+      "sql server 2025"
+     ],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.02",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.8",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.018,
+     "cvss": 8.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134096",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-134102",
+     "headline": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network",
+     "products": [
+      "sql server 2017",
+      "sql server 2019",
+      "sql server 2022",
+      "sql server 2025"
+     ],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.02",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.8",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.018,
+     "cvss": 8.8,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134102",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-149385",
+     "headline": "The Microsoft Azure provider's GCSToAzureBlobStorageOperator and S3ToAzureBlobStorageOperator built destination blob names from source object names without r...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.1",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.007,
+     "cvss": 9.1,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149385",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-162078",
+     "headline": "UVdesk core-framework through 1.1.7 contains a path traversal vulnerability in TicketService::saveThreadEmailAttachments() that allows unauthenticated attack...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.01",
+       "points": 0
+      },
+      {
+       "label": "Severity 9.3",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.013,
+     "cvss": 9.3,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162078",
+     "take": "",
+     "action": ""
+    },
+    {
+     "id": "CVE-2026-162562",
+     "headline": "PHPOffice PhpSpreadsheet through 2.4.10, 3.0.0 before 3.10.10, and 4.0.0 before 5.12.0 contains a denial of service vulnerability in Reader\\Html because cols...",
+     "products": [],
+     "score": 39,
+     "factors": [
+      {
+       "label": "Runs in this environment",
+       "points": 30
+      },
+      {
+       "label": "Exploit likelihood 0.00",
+       "points": 0
+      },
+      {
+       "label": "Severity 8.7",
+       "points": 9
+      }
+     ],
+     "kev": false,
+     "ransomware": false,
+     "epss": 0.004,
+     "cvss": 8.7,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162562",
      "take": "",
      "action": ""
     }
